@@ -101,8 +101,8 @@ const en = {
       description: "Browser-based cybersecurity training game. Pick a Windows, macOS or Linux workstation and work a real SOC case: triage the alert, investigate in a SIEM, check threat intel, contain the attack and write a graded 5 Ws report. Missions are data, and the code is checked by CodeQL and tests on every change.",
       tech: ["React", "TypeScript", "Vite", "Zustand", "CodeQL", "SIEM"],
       link: "https://thuanykamers.github.io/secops-desktop/",
-      image: "images/projects/capaSecOps.webp",
-      cover: "images/projects/capaSecOps.webp"
+      image: "images/projects/capaSecOps-v2.webp",
+      cover: "images/projects/capaSecOps-v2.webp"
     },
     {
       title: "Rubble Tracker",
