@@ -1,5 +1,12 @@
 # Portfolio – Thuany Paula Kamers
 
+[![CI](https://github.com/ThuanyKamers/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ThuanyKamers/portfolio/actions/workflows/ci.yml)
+[![Deploy](https://github.com/ThuanyKamers/portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/ThuanyKamers/portfolio/actions/workflows/deploy.yml)
+[![CodeQL](https://github.com/ThuanyKamers/portfolio/actions/workflows/codeql.yml/badge.svg)](https://github.com/ThuanyKamers/portfolio/actions/workflows/codeql.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**English** · [Português](README.pt-BR.md)
+
 My personal portfolio website, built with React and TypeScript.
 
 **Live site:** https://thuanykamers.github.io/portfolio/
@@ -35,11 +42,11 @@ My personal portfolio website, built with React and TypeScript.
 - Custom 404 page in the same console style, with a 3D cube made in pure CSS
 - Search-friendly: Open Graph preview image, structured data (schema.org Person), canonical URL and sitemap
 - Visit counter in the footer
-- Lint and build checks on every pull request, and automatic deploy to GitHub Pages on every push to `main`
+- Lint and build checks on every pull request, CodeQL security scanning, and automatic deploy to GitHub Pages on every push to `main`
 
 ## Run locally
 
-Requirements: Node.js 20 or newer.
+Requirements: Node.js 20 or newer (the version is pinned in `.nvmrc`, so `nvm use` picks it up).
 
 ```bash
 npm install
@@ -47,7 +54,14 @@ cp .env.example .env   # then fill in your EmailJS, Supabase and GIPHY values
 npm run dev
 ```
 
-Other scripts: `npm run build`, `npm run preview` (serves the build at http://localhost:4173/portfolio/) and `npm run lint`.
+| Script | What it does |
+| --- | --- |
+| `npm run dev` | Starts the dev server (fetches the latest writeups first) |
+| `npm run build` | Type-checks and builds the site into `dist/` |
+| `npm run preview` | Serves the build at http://localhost:4173/portfolio/ |
+| `npm run lint` | Runs ESLint |
+
+Before each build, `scripts/` pulls the latest TryHackMe writeups. The TryHackMe profile numbers are only refreshed in GitHub Actions; a local build uses the saved copy in `src/data/`, so your working tree stays clean.
 
 ### Environment variables
 
@@ -82,6 +96,10 @@ src/
 .github/workflows/ lint and build checks, deploy to GitHub Pages
 supabase/          SQL for the chat table, its security policies and rate limit
 ```
+
+## Security
+
+Found a problem? Please report it privately, as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
