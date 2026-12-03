@@ -117,7 +117,7 @@ const en = {
       title: "Electronic Time-Tracking System",
       category: "dev",
       description: "Web system for working hours and time banks built for Brazilian labour law (CLT and Ordinance 671), with a tamper-proof audit trail and an AI assistant for admins.",
-      tech: ["PHP", "MySQL", "React", "TypeScript", "APIs"],
+      tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "React", "TypeScript", "APIs"],
       link: "https://skinny-protest-638.notion.site/Electronic-Time-Tracking-System-3373f2d9e43b80148ce6d1cb4740ea06",
       image: "images/projects/capaPonto-v2.webp",
       cover: "images/projects/capaPonto-v2.webp"

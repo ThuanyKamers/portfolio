@@ -117,7 +117,7 @@ const pt = {
       title: "Sistema de Ponto Eletrônico",
       category: "dev",
       description: "Sistema web de jornada e banco de horas conforme a CLT e a Portaria 671, com trilha de auditoria à prova de alteração e assistente de IA para administradores.",
-      tech: ["PHP", "MySQL", "React", "TypeScript", "APIs"],
+      tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "React", "TypeScript", "APIs"],
       link: "https://skinny-protest-638.notion.site/Sistema-de-Ponto-Eletr-nico-3eb3f2d9e43b81dba454c7e49c96e539",
       image: "images/projects/capaPonto-v2.webp",
       cover: "images/projects/capaPonto-v2.webp"
