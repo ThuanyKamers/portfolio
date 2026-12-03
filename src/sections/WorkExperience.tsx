@@ -122,7 +122,7 @@ const WorkExperience: React.FC = () => {
       { id: "amazon", company: "Amazon", country: "germany", it: false, positions: [fromJob(de[0]), fromJob(de[1])], photos: photos(PHOTOS.amazon) },
       {
         id: "sp", company: "SistemaPET", country: "brazil", it: true,
-        positions: [itPosition("sp", "")],
+        positions: [itPosition("sp", "Florianópolis")],
         photos: photos(PHOTOS.sp, list(t("exp.sp.captions", { returnObjects: true }))),
         doc: { label: t("exp.sp.doc"), url: t("exp.sp.docUrl") },
       },
