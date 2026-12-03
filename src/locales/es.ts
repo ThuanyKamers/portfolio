@@ -98,7 +98,7 @@ const es = {
     {
       title: "SecOps Desktop",
       category: "security",
-      description: "Juego de entrenamiento en ciberseguridad que corre en el navegador. Elige una estación Windows, macOS o Linux y resuelve un caso real de SOC: triaje de la alerta, investigación en un SIEM, threat intel, contención del ataque y un informe 5 Ws calificado. Las misiones son datos, y el código pasa por CodeQL y pruebas en cada cambio.",
+      description: "Juego de entrenamiento en ciberseguridad que corre en el navegador. Elige una estación Windows, macOS o Linux y resuelve un caso real de SOC: triaje de la alerta, investigación en un SIEM, threat intel, contención del ataque y un informe 5 Ws calificado. El inicio de sesión se hace con la cuenta de GitHub vía OAuth. Las misiones son datos, y el código pasa por CodeQL y pruebas en cada cambio.",
       tech: ["React", "TypeScript", "Vite", "Zustand", "CodeQL", "SIEM"],
       link: "https://thuanykamers.github.io/secops-desktop/",
       image: "images/projects/capaSecOps-v2.webp",
