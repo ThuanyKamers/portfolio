@@ -124,8 +124,6 @@ export const ShowcaseItem: React.FC<ShowcaseItemProps> = ({
             onClick={onMediaClick}
             onMouseEnter={() => setHovered(true)}
             onMouseLeave={() => setHovered(false)}
-            role={primary ? 'link' : undefined}
-            aria-label={primary ? `${title}, ${primary.label}` : undefined}
             style={fit === 'cover' && ratio ? { aspectRatio: String(ratio) } : undefined}
           >
             {images.map((src, i) => near(i) && (
@@ -144,10 +142,18 @@ export const ShowcaseItem: React.FC<ShowcaseItemProps> = ({
               />
             ))}
 
+            {/* Link de verdade para quem navega com Tab ou leitor de tela; o clique na foto continua abrindo o mesmo link */}
             {primary && (
-              <span className="showcase__open">
-                {primary.label} <FiArrowUpRight />
-              </span>
+              <a
+                className="showcase__open"
+                href={primary.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${title}, ${primary.label}`}
+                onClick={(e) => e.stopPropagation()}
+              >
+                {primary.label} <FiArrowUpRight aria-hidden />
+              </a>
             )}
 
             {multi && (
