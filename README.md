@@ -66,12 +66,14 @@ For the deployed site, the three EmailJS values are stored as repository secrets
 
 ```
 public/            images, icons, web manifest, service worker and 404 page
+scripts/           run before the build: fetch the TryHackMe profile numbers and the latest writeups
 src/
+  assets/fonts/    self-hosted Inter, Space Grotesk and JetBrains Mono
   components/      header, footer, globe, project card, command menu, hidden terminal and UI components
     chat/          visitor chat (panel, profile form, GIF picker)
   sections/        page sections (Hero, Work Experience, Tech Stack, Projects, Writeups, Achievements, Contact)
   locales/         translations, one file per language
-  data/            list of writeups
+  data/            list of writeups and saved TryHackMe profile numbers
   styles/          global styles and design tokens, one file per section
   lib/             Supabase client
   utils/           small helpers (sounds, smooth scrolling to a section, asset paths)
