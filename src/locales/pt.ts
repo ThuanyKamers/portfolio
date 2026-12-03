@@ -151,7 +151,7 @@ const pt = {
     {
       title: "Nuvem Segura: CEI Snoopy",
       category: "community",
-      description: "Projeto de extensão: migração dos registros de uma creche pública para uma nuvem segura e capacitação da equipe para gerenciá-los.",
+      description: "Projeto de extensão: migração dos registros de uma creche pública para uma nuvem segura e 4 semanas de oficinas para que a equipe de 5 educadoras e gestoras passasse a gerenciá-los sozinha.",
       tech: ["Google Drive", "Nuvem", "Capacitação Digital"],
       link: "https://skinny-protest-638.notion.site/Secure-Cloud-Protecting-the-Memory-of-CEI-Snoopy-3e43f2d9e43b81b5af28f88955de4e04",
       image: "images/projects/capaNuvem-v3.webp",

@@ -151,7 +151,7 @@ const de = {
     {
       title: "Sichere Cloud: CEI Snoopy",
       category: "community",
-      description: "Hochschul-Praxisprojekt: Migration der Unterlagen einer öffentlichen Kita in eine sichere Cloud und Schulung des Teams im Umgang damit.",
+      description: "Hochschul-Praxisprojekt: Migration der Unterlagen einer öffentlichen Kita in eine sichere Cloud und 4 Wochen Workshops, damit das Team aus 5 Erzieherinnen und Leitung sie selbstständig verwaltet.",
       tech: ["Google Drive", "Cloud", "Digitale Schulung"],
       link: "https://skinny-protest-638.notion.site/Sichere-Cloud-Das-Ged-chtnis-des-CEI-Snoopy-sch-tzen-3e43f2d9e43b81038633d97c5c6fe43f",
       image: "images/projects/capaNuvem-v3.webp",
