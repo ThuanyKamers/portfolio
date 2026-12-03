@@ -151,7 +151,7 @@ const en = {
     {
       title: "Secure Cloud: CEI Snoopy",
       category: "community",
-      description: "University extension project: moved the records of a public daycare centre to a secure cloud and trained its staff to manage them.",
+      description: "University extension project: moved the records of a public daycare centre to a secure cloud and ran 4 weeks of workshops so its team of 5 educators and managers could handle them on their own.",
       tech: ["Google Drive", "Cloud", "Digital Training"],
       link: "https://skinny-protest-638.notion.site/Secure-Cloud-Protecting-the-Memory-of-CEI-Snoopy-3e43f2d9e43b81b5af28f88955de4e04",
       image: "images/projects/capaNuvem-v3.webp",
