@@ -107,7 +107,7 @@ const Globe = ({ size = 600, onMarkerClick, labels }: GlobeProps) => {
       raiseContinents(geometry, heightImage, LAND_HEIGHT);
       requestRender();
     };
-    heightImage.src = asset("images/globe/earth-height-hd.png");
+    heightImage.src = asset("images/globe/earth-height-hd.webp");
 
     // Texturas HD: cor 4096 px e mapa de normais (luz fina nas bordas dos continentes)
     const maxAniso = renderer.capabilities.getMaxAnisotropy();
