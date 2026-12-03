@@ -117,7 +117,7 @@ const es = {
       title: "Sistema de Control de Asistencia",
       category: "dev",
       description: "Sistema web de jornada laboral y banco de horas conforme a la legislación laboral brasileña (CLT y Portaria 671), con registro de auditoría inalterable y asistente de IA para administradores.",
-      tech: ["PHP", "MySQL", "React", "TypeScript", "APIs"],
+      tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "React", "TypeScript", "APIs"],
       link: "https://skinny-protest-638.notion.site/Electronic-Time-Tracking-System-3373f2d9e43b80148ce6d1cb4740ea06",
       image: "images/projects/capaPonto-v2.webp",
       cover: "images/projects/capaPonto-v2.webp"

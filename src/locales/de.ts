@@ -117,7 +117,7 @@ const de = {
       title: "Elektronisches Zeiterfassungssystem",
       category: "dev",
       description: "Websystem für Arbeitszeit und Zeitkonten nach brasilianischem Arbeitsrecht (CLT und Verordnung 671), mit manipulationssicherem Audit-Trail und KI-Assistent für Administratoren.",
-      tech: ["PHP", "MySQL", "React", "TypeScript", "APIs"],
+      tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "React", "TypeScript", "APIs"],
       link: "https://skinny-protest-638.notion.site/Elektronisches-Zeiterfassungssystem-3e73f2d9e43b811490d5f15f543f2024",
       image: "images/projects/capaPonto-v2.webp",
       cover: "images/projects/capaPonto-v2.webp"

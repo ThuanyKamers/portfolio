@@ -117,7 +117,7 @@ const fr = {
       title: "Système de Pointage Électronique",
       category: "dev",
       description: "Système web de gestion du temps de travail et des heures conforme au droit du travail brésilien (CLT et Portaria 671), avec piste d'audit infalsifiable et assistant IA pour les administrateurs.",
-      tech: ["PHP", "MySQL", "React", "TypeScript", "APIs"],
+      tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript", "React", "TypeScript", "APIs"],
       link: "https://skinny-protest-638.notion.site/Electronic-Time-Tracking-System-3373f2d9e43b80148ce6d1cb4740ea06",
       image: "images/projects/capaPonto-v2.webp",
       cover: "images/projects/capaPonto-v2.webp"
