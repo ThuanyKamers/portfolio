@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { FiChevronDown } from "react-icons/fi";
 import { MdTranslate } from "react-icons/md";
 import { useTranslation } from 'react-i18next';
@@ -18,6 +18,7 @@ const LanguageDropdown = () => {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const menuId = useId(); // o seletor aparece duas vezes (desktop e celular), cada um com seu id
 
   // Fecha o menu ao clicar ou tocar fora dele, ou ao apertar Esc
   useEffect(() => {
@@ -61,7 +62,7 @@ const LanguageDropdown = () => {
           aria-label={`${t('palette.language')}: ${currentLang}`}
           aria-haspopup="true"
           aria-expanded={open}
-          aria-controls="language-menu"
+          aria-controls={menuId}
           whileTap={{ scale: 0.95 }}
           style={{ padding: '10px 18px', borderRadius: '12px', gap: '8px' }}
           className="flex items-center font-semibold transition-all cursor-pointer text-slate-200 hover:text-white"
@@ -74,7 +75,7 @@ const LanguageDropdown = () => {
 
         {/* Fechado, o menu sai da ordem do Tab e dos leitores de tela */}
         <motion.ul
-          id="language-menu"
+          id={menuId}
           inert={!open}
           initial={wrapperVariants.closed}
           variants={wrapperVariants}
