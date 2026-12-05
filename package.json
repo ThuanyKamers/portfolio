@@ -2,6 +2,14 @@
   "name": "portfolio",
   "private": true,
   "version": "0.0.0",
+  "description": "Personal portfolio of Thuany Kamers, built with React, TypeScript and Vite",
+  "author": "Thuany Kamers",
+  "license": "MIT",
+  "homepage": "https://thuanykamers.github.io/portfolio/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThuanyKamers/portfolio.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
