@@ -11,6 +11,9 @@
     "url": "https://github.com/ThuanyKamers/portfolio.git"
   },
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "vite",
     "predev": "node scripts/fetch-writeups.mjs",
