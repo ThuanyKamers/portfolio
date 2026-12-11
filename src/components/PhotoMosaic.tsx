@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { useTranslation } from 'react-i18next';
 import { FiChevronLeft, FiChevronRight, FiX } from 'react-icons/fi';
 import { zoomIn, zoomOut } from '../utils/macZoom';
 
@@ -59,6 +60,7 @@ const justify = (photos: MosaicPhoto[], width: number): Row[] => {
 // Grade de fotos inteiras, sem corte e sem bordas, com o final alinhado.
 // O tamanho de cada foto é conhecido de antemão, então o espaço é reservado antes de carregar.
 export const PhotoMosaic: React.FC<PhotoMosaicProps> = ({ photos, title }) => {
+  const { t } = useTranslation();
   const rootRef = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
   const [open, setOpen] = useState<number | null>(null);
@@ -178,9 +180,9 @@ export const PhotoMosaic: React.FC<PhotoMosaicProps> = ({ photos, title }) => {
             className="lightbox__img"
             onClick={(e) => e.stopPropagation()}
           />
-          <button className="lightbox__btn lightbox__close" onClick={close} aria-label="Close"><FiX /></button>
-          <button className="lightbox__btn lightbox__prev" onClick={(e) => { e.stopPropagation(); step(-1); }} aria-label="Previous"><FiChevronLeft /></button>
-          <button className="lightbox__btn lightbox__next" onClick={(e) => { e.stopPropagation(); step(1); }} aria-label="Next"><FiChevronRight /></button>
+          <button className="lightbox__btn lightbox__close" onClick={close} aria-label={t("work.close")}><FiX /></button>
+          <button className="lightbox__btn lightbox__prev" onClick={(e) => { e.stopPropagation(); step(-1); }} aria-label={t("work.prev")}><FiChevronLeft /></button>
+          <button className="lightbox__btn lightbox__next" onClick={(e) => { e.stopPropagation(); step(1); }} aria-label={t("work.next")}><FiChevronRight /></button>
           <span className="lightbox__counter">{open + 1} / {photos.length}</span>
         </div>,
         document.body
