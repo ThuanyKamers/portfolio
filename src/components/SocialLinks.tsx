@@ -25,7 +25,7 @@ const SocialLinks: React.FC<SocialLinksProps> = ({ size = 28, className = '' }) 
         className="transition-transform duration-300 hover:scale-110 hover:text-cyan-400"
         style={{ color: 'var(--text-muted)' }}
       >
-        <Icon size={size} />
+        <Icon size={size} aria-hidden />
       </a>
     ))}
   </div>
