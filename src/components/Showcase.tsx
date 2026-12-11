@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { FiArrowUpRight, FiChevronLeft, FiChevronRight } from 'react-icons/fi';
@@ -33,6 +34,7 @@ const isRealLink = (url?: string) => !!url && url !== '#';
 export const ShowcaseItem: React.FC<ShowcaseItemProps> = ({
   title, subtitle, description, images, tags, details, links = [], fit = 'cover', reverse, autoPlay = true, mosaic,
 }) => {
+  const { t } = useTranslation();
   const rootRef = useRef<HTMLElement>(null);
   const [index, setIndex] = useState(0);
   const [inView, setInView] = useState(false);
@@ -158,10 +160,10 @@ export const ShowcaseItem: React.FC<ShowcaseItemProps> = ({
 
             {multi && (
               <>
-                <button className="showcase__nav showcase__nav--prev" onClick={go(-1)} aria-label="Previous">
+                <button className="showcase__nav showcase__nav--prev" onClick={go(-1)} aria-label={t("work.prev")}>
                   <FiChevronLeft />
                 </button>
-                <button className="showcase__nav showcase__nav--next" onClick={go(1)} aria-label="Next">
+                <button className="showcase__nav showcase__nav--next" onClick={go(1)} aria-label={t("work.next")}>
                   <FiChevronRight />
                 </button>
                 <span className="showcase__counter">{index + 1} / {images.length}</span>
