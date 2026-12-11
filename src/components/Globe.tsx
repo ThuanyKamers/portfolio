@@ -303,6 +303,7 @@ const Globe = ({ size = 600, onMarkerClick, labels }: GlobeProps) => {
       <div ref={mountRef} />
       {MARKERS.map((m, i) => (
         <button
+          type="button"
           key={m.id}
           ref={(el) => { pinRefs.current[i] = el; }}
           className="globe-pin"

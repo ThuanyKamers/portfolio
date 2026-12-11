@@ -160,10 +160,10 @@ export const ShowcaseItem: React.FC<ShowcaseItemProps> = ({
 
             {multi && (
               <>
-                <button className="showcase__nav showcase__nav--prev" onClick={go(-1)} aria-label={t("work.prev")}>
+                <button type="button" className="showcase__nav showcase__nav--prev" onClick={go(-1)} aria-label={t("work.prev")}>
                   <FiChevronLeft />
                 </button>
-                <button className="showcase__nav showcase__nav--next" onClick={go(1)} aria-label={t("work.next")}>
+                <button type="button" className="showcase__nav showcase__nav--next" onClick={go(1)} aria-label={t("work.next")}>
                   <FiChevronRight />
                 </button>
                 <span className="showcase__counter">{index + 1} / {images.length}</span>

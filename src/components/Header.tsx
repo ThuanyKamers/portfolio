@@ -90,6 +90,7 @@ const Header: React.FC = () => {
             <SoundToggle />
             <LanguageSwitcher />
             <button
+              type="button"
               className="flex flex-col justify-center items-center w-8 h-8 gap-1.5"
               onClick={() => setMenuOpen(!menuOpen)}
               aria-label="Menu"
@@ -137,6 +138,7 @@ const Header: React.FC = () => {
         <nav className="flex flex-col" style={{ padding: '4px 20px 20px', gap: '4px' }}>
           {navItems.map((item) => (
             <button
+              type="button"
               key={item.id}
               onClick={() => scrollToSection(item.id)}
               className="text-left text-sm font-bold uppercase tracking-widest transition-colors duration-200"
