@@ -28,4 +28,12 @@ const cspPlugin = (): Plugin => ({
 export default defineConfig(({ command, isPreview }) => ({
   plugins: [react(), cspPlugin()],
   base: command === 'build' || isPreview ? '/portfolio/' : '/',
+  build: {
+    rollupOptions: {
+      output: {
+        // three.js é grande e muda pouco: num arquivo próprio ele fica em cache entre deploys
+        manualChunks: (id: string) => (id.includes('node_modules/three/') ? 'three' : undefined),
+      },
+    },
+  },
 }))
