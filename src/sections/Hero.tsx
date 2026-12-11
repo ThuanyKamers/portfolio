@@ -96,6 +96,7 @@ const Hero: React.FC = () => {
             alt="Thuany Kamers"
             width={240}
             height={240}
+            fetchPriority="high"
             className="hero-avatar"
           />
         </div>
