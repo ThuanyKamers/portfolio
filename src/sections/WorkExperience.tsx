@@ -360,7 +360,7 @@ const WorkExperience: React.FC = () => {
       {viewer && current && createPortal(
         <div ref={backdropRef} className="work-viewer" onClick={closeViewer} role="dialog" aria-modal="true" aria-label={viewer.entry.company}>
           <div ref={cardRef} className="work-viewer__card" onClick={(ev) => ev.stopPropagation()}>
-            <button className="work-viewer__close" onClick={closeViewer} aria-label={t("work.close")}>
+            <button type="button" className="work-viewer__close" onClick={closeViewer} aria-label={t("work.close")}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden>
                 <path d="M18 6 6 18M6 6l12 12" />
               </svg>
@@ -368,8 +368,8 @@ const WorkExperience: React.FC = () => {
             <img key={current.src} className="work-viewer__img" src={current.src} alt={current.caption || viewer.entry.company} draggable={false} />
             {viewer.entry.photos.length > 1 && (
               <>
-                <button className="work-viewer__nav work-viewer__nav--prev" onClick={() => step(-1)} aria-label={t("work.prev")}>‹</button>
-                <button className="work-viewer__nav work-viewer__nav--next" onClick={() => step(1)} aria-label={t("work.next")}>›</button>
+                <button type="button" className="work-viewer__nav work-viewer__nav--prev" onClick={() => step(-1)} aria-label={t("work.prev")}>‹</button>
+                <button type="button" className="work-viewer__nav work-viewer__nav--next" onClick={() => step(1)} aria-label={t("work.next")}>›</button>
               </>
             )}
             <div className="work-viewer__caption">

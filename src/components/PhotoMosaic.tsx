@@ -148,6 +148,7 @@ export const PhotoMosaic: React.FC<PhotoMosaicProps> = ({ photos, title }) => {
           <div key={r} className="mosaic__row" style={{ height: row.height }}>
             {row.items.map(({ photo, index }, k) => (
               <button
+                type="button"
                 key={photo.src}
                 className="mosaic__tile"
                 style={{ width: row.height * (photo.w / photo.h), transitionDelay: `${(r + k) * 60}ms` }}
@@ -180,9 +181,9 @@ export const PhotoMosaic: React.FC<PhotoMosaicProps> = ({ photos, title }) => {
             className="lightbox__img"
             onClick={(e) => e.stopPropagation()}
           />
-          <button className="lightbox__btn lightbox__close" onClick={close} aria-label={t("work.close")}><FiX /></button>
-          <button className="lightbox__btn lightbox__prev" onClick={(e) => { e.stopPropagation(); step(-1); }} aria-label={t("work.prev")}><FiChevronLeft /></button>
-          <button className="lightbox__btn lightbox__next" onClick={(e) => { e.stopPropagation(); step(1); }} aria-label={t("work.next")}><FiChevronRight /></button>
+          <button type="button" className="lightbox__btn lightbox__close" onClick={close} aria-label={t("work.close")}><FiX /></button>
+          <button type="button" className="lightbox__btn lightbox__prev" onClick={(e) => { e.stopPropagation(); step(-1); }} aria-label={t("work.prev")}><FiChevronLeft /></button>
+          <button type="button" className="lightbox__btn lightbox__next" onClick={(e) => { e.stopPropagation(); step(1); }} aria-label={t("work.next")}><FiChevronRight /></button>
           <span className="lightbox__counter">{open + 1} / {photos.length}</span>
         </div>,
         document.body
