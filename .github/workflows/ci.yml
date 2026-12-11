@@ -1,8 +1,10 @@
 name: CI
 
-# Confere cada pull request antes do merge: o código precisa passar no lint e compilar
+# Confere cada pull request e cada push na main: o código precisa passar no lint e compilar
 on:
   pull_request:
+    branches: [main]
+  push:
     branches: [main]
 
 permissions:
