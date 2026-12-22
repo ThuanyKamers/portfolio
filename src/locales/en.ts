@@ -239,7 +239,70 @@ const en = {
   "intl.germany.jobs": [
     { "period": "2026", "role": "Sortation Associate", "company": "Amazon — Euskirchen", "description": "Picking parcel bags and loading them onto roll carts (12 bags per cart) for delivery. Scanner-guided staging of roll carts at the assigned handover points for delivery drivers. Managing the material cycle: collecting empty roll carts and preparing empty bags for the night shift to fill." },
     { "period": "2025-26", "role": "Sortation Associate", "company": "Amazon — Aachen", "description": "Handling logistics processes in a high-volume distribution centre, with a focus on Problem Solve and quality control. Carrying out Induct and Stow processes and ensuring inventory accuracy. Scanner-guided picking of parcel bags and staging of roll carts for delivery drivers. Meeting productivity and occupational safety targets. Daily collaboration in a multilingual team (working language: English)." }
-  ]
+  ],
+  "nav.recruiters": "Recruiters",
+  "recruiter.title": "For",
+  "recruiter.subtitle": "Recruiters",
+  "recruiter.kicker": "tl;dr · 1 minute read",
+  "recruiter.pitch": "Junior developer and IT support professional with a Bachelor's in Information Systems (final grade 9.1/10). Two IT internships in Brazil: full-stack development of a web time-tracking system, and IT support with around 400 tickets solved. Now based in Germany and studying cybersecurity with a focus on SOC and Blue Team.",
+  "recruiter.facts": [
+    {
+      "label": "Looking for",
+      "value": "Junior developer, IT support or SOC roles"
+    },
+    {
+      "label": "Based in",
+      "value": "Germany"
+    },
+    {
+      "label": "Education",
+      "value": "Bachelor's in Information Systems, Unisul (2026)"
+    },
+    {
+      "label": "IT experience",
+      "value": "2 internships, 2024-2025"
+    }
+  ],
+  "recruiter.highlightsLabel": "Highlights",
+  "recruiter.highlights": [
+    "Around 400 support tickets solved in ServiceNow",
+    "Over 1,000 documents migrated from Confluence to SharePoint",
+    "Over 50 user accounts set up in Active Directory and Google Admin",
+    "Full-stack time-tracking prototype using the OpenAI and Meta APIs",
+    "3rd place at Startup Weekend Cyber Security 2025"
+  ],
+  "recruiter.skillsLabel": "Core skills",
+  "recruiter.languagesLabel": "Languages",
+  "recruiter.languages": [
+    {
+      "name": "Portuguese",
+      "level": "Native",
+      "score": 5
+    },
+    {
+      "name": "English",
+      "level": "Fluent",
+      "score": 4
+    },
+    {
+      "name": "Spanish",
+      "level": "Good",
+      "score": 3
+    },
+    {
+      "name": "German",
+      "level": "Basic",
+      "score": 2
+    }
+  ],
+  "recruiter.cvLabel": "Download my CV",
+  "recruiter.cvEn": "CV in English",
+  "recruiter.cvDe": "CV in German",
+  "recruiter.cvNote": "PDF. Phone number and references on request.",
+  "recruiter.contact": "Get in touch",
+  "hero.cv": "Download CV",
+  "hero.recruiters": "1-minute summary",
+  "palette.cv": "Download CV"
 };
 
 export default en;

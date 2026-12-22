@@ -239,7 +239,70 @@ const fr = {
   "intl.germany.jobs": [
     { "period": "2026", "role": "Sortation Associate", "company": "Amazon — Euskirchen", "description": "Préparation des sacs de colis et chargement sur des chariots (12 sacs par chariot) pour la livraison. Mise en place des chariots, guidée par scanner, aux points de remise attribués aux livreurs. Gestion du cycle du matériel : récupération des chariots vides et préparation des sacs vides que l'équipe de nuit remplira." },
     { "period": "2025-26", "role": "Sortation Associate", "company": "Amazon — Aachen", "description": "Gestion de processus logistiques dans un centre de distribution à fort volume, avec un accent sur le Problem Solve et le contrôle qualité. Réalisation des processus Induct et Stow en garantissant l'exactitude des stocks. Préparation des sacs de colis et mise en place des chariots, guidées par scanner, pour les livreurs. Respect des objectifs de productivité et de sécurité au travail. Collaboration quotidienne au sein d'une équipe multilingue (langue de travail : anglais)." }
-  ]
+  ],
+  "nav.recruiters": "Recruteurs",
+  "recruiter.title": "Pour les",
+  "recruiter.subtitle": "Recruteurs",
+  "recruiter.kicker": "tl;dr · 1 minute de lecture",
+  "recruiter.pitch": "Développeuse junior et professionnelle du support informatique, titulaire d'une licence en Systèmes d'information (note finale 9,1 sur 10). Deux stages en informatique au Brésil : développement full-stack d'un système web de pointage et support informatique avec environ 400 tickets résolus. J'habite aujourd'hui en Allemagne et j'étudie la cybersécurité, avec un accent sur le SOC et la Blue Team.",
+  "recruiter.facts": [
+    {
+      "label": "Je cherche",
+      "value": "Postes de développeuse junior, support informatique ou SOC"
+    },
+    {
+      "label": "J'habite en",
+      "value": "Allemagne"
+    },
+    {
+      "label": "Formation",
+      "value": "Licence en Systèmes d'information, Unisul (2026)"
+    },
+    {
+      "label": "Expérience IT",
+      "value": "2 stages, 2024-2025"
+    }
+  ],
+  "recruiter.highlightsLabel": "Points forts",
+  "recruiter.highlights": [
+    "Environ 400 tickets de support résolus dans ServiceNow",
+    "Plus de 1 000 documents migrés de Confluence vers SharePoint",
+    "Plus de 50 comptes utilisateurs créés dans Active Directory et Google Admin",
+    "Prototype full-stack de pointage utilisant les API d'OpenAI et de Meta",
+    "3e place au Startup Weekend Cyber Security 2025"
+  ],
+  "recruiter.skillsLabel": "Compétences clés",
+  "recruiter.languagesLabel": "Langues",
+  "recruiter.languages": [
+    {
+      "name": "Portugais",
+      "level": "Langue maternelle",
+      "score": 5
+    },
+    {
+      "name": "Anglais",
+      "level": "Courant",
+      "score": 4
+    },
+    {
+      "name": "Espagnol",
+      "level": "Bon niveau",
+      "score": 3
+    },
+    {
+      "name": "Allemand",
+      "level": "Notions",
+      "score": 2
+    }
+  ],
+  "recruiter.cvLabel": "Téléchargez mon CV",
+  "recruiter.cvEn": "CV en anglais",
+  "recruiter.cvDe": "CV en allemand",
+  "recruiter.cvNote": "PDF. Téléphone et références sur demande.",
+  "recruiter.contact": "Me contacter",
+  "hero.cv": "Télécharger le CV",
+  "hero.recruiters": "Résumé en 1 minute",
+  "palette.cv": "Télécharger le CV"
 };
 
 export default fr;

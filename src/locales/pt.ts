@@ -239,7 +239,70 @@ const pt = {
   "intl.germany.jobs": [
     { "period": "2026", "role": "Sortation Associate", "company": "Amazon — Euskirchen", "description": "Separação de sacos de pacotes e carregamento em carrinhos (12 sacos por carrinho) para a entrega. Posicionamento dos carrinhos com auxílio de scanner nos pontos de entrega designados aos motoristas. Gestão do ciclo de materiais: coleta dos carrinhos vazios e preparação dos sacos vazios para o turno da noite encher." },
     { "period": "2025-26", "role": "Sortation Associate", "company": "Amazon — Aachen", "description": "Execução de processos logísticos em um centro de distribuição de alto volume, com foco em Problem Solve e controle de qualidade. Realização dos processos de Induct e Stow, garantindo a precisão do inventário. Separação de sacos de pacotes e posicionamento de carrinhos com auxílio de scanner para os motoristas de entrega. Cumprimento das metas de produtividade e de segurança do trabalho. Colaboração diária em uma equipe multilíngue (idioma de trabalho: inglês)." }
-  ]
+  ],
+  "nav.recruiters": "Recrutadores",
+  "recruiter.title": "Para",
+  "recruiter.subtitle": "Recrutadores",
+  "recruiter.kicker": "tl;dr · leitura de 1 minuto",
+  "recruiter.pitch": "Desenvolvedora júnior e profissional de suporte de TI, formada em Sistemas de Informação (nota final 9,1 de 10). Dois estágios de TI no Brasil: desenvolvimento full-stack de um sistema web de ponto eletrônico e suporte de TI com cerca de 400 chamados resolvidos. Hoje moro na Alemanha e estudo cibersegurança, com foco em SOC e Blue Team.",
+  "recruiter.facts": [
+    {
+      "label": "Procuro",
+      "value": "Vagas de dev júnior, suporte de TI ou SOC"
+    },
+    {
+      "label": "Moro em",
+      "value": "Alemanha"
+    },
+    {
+      "label": "Formação",
+      "value": "Bacharelado em Sistemas de Informação, Unisul (2026)"
+    },
+    {
+      "label": "Experiência em TI",
+      "value": "2 estágios, 2024-2025"
+    }
+  ],
+  "recruiter.highlightsLabel": "Destaques",
+  "recruiter.highlights": [
+    "Cerca de 400 chamados de suporte resolvidos no ServiceNow",
+    "Mais de 1.000 documentos migrados do Confluence para o SharePoint",
+    "Mais de 50 contas de usuário criadas no Active Directory e no Google Admin",
+    "Protótipo full-stack de ponto eletrônico usando as APIs da OpenAI e da Meta",
+    "3º lugar no Startup Weekend Cyber Security 2025"
+  ],
+  "recruiter.skillsLabel": "Principais habilidades",
+  "recruiter.languagesLabel": "Idiomas",
+  "recruiter.languages": [
+    {
+      "name": "Português",
+      "level": "Nativo",
+      "score": 5
+    },
+    {
+      "name": "Inglês",
+      "level": "Fluente",
+      "score": 4
+    },
+    {
+      "name": "Espanhol",
+      "level": "Bom",
+      "score": 3
+    },
+    {
+      "name": "Alemão",
+      "level": "Básico",
+      "score": 2
+    }
+  ],
+  "recruiter.cvLabel": "Baixe meu currículo",
+  "recruiter.cvEn": "Currículo em inglês",
+  "recruiter.cvDe": "Currículo em alemão",
+  "recruiter.cvNote": "PDF. Telefone e referências sob pedido.",
+  "recruiter.contact": "Fale comigo",
+  "hero.cv": "Baixar currículo",
+  "hero.recruiters": "Resumo em 1 minuto",
+  "palette.cv": "Baixar currículo"
 };
 
 export default pt;
