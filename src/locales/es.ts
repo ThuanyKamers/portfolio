@@ -239,7 +239,70 @@ const es = {
   "intl.germany.jobs": [
     { "period": "2026", "role": "Sortation Associate", "company": "Amazon — Euskirchen", "description": "Recogida de bolsas de paquetes y carga en carros (12 bolsas por carro) para el reparto. Ubicación de los carros guiada por escáner en los puntos de entrega asignados a los conductores de reparto. Gestión del ciclo de material: recogida de carros vacíos y preparación de bolsas vacías para que el turno de noche las llene." },
     { "period": "2025-26", "role": "Sortation Associate", "company": "Amazon — Aachen", "description": "Gestión de procesos logísticos en un centro de distribución de alto volumen, con foco en Problem Solve y control de calidad. Ejecución de los procesos de Induct y Stow, garantizando la precisión del inventario. Recogida de bolsas de paquetes y ubicación de carros guiadas por escáner para los conductores de reparto. Cumplimiento de los objetivos de productividad y de seguridad laboral. Colaboración diaria en un equipo multilingüe (idioma de trabajo: inglés)." }
-  ]
+  ],
+  "nav.recruiters": "Reclutadores",
+  "recruiter.title": "Para",
+  "recruiter.subtitle": "Reclutadores",
+  "recruiter.kicker": "tl;dr · lectura de 1 minuto",
+  "recruiter.pitch": "Desarrolladora junior y profesional de soporte de TI, licenciada en Sistemas de Información (nota final 9,1 de 10). Dos prácticas de TI en Brasil: desarrollo full-stack de un sistema web de control horario y soporte de TI con unos 400 tickets resueltos. Ahora vivo en Alemania y estudio ciberseguridad, con foco en SOC y Blue Team.",
+  "recruiter.facts": [
+    {
+      "label": "Busco",
+      "value": "Puestos de desarrollo junior, soporte de TI o SOC"
+    },
+    {
+      "label": "Vivo en",
+      "value": "Alemania"
+    },
+    {
+      "label": "Formación",
+      "value": "Licenciatura en Sistemas de Información, Unisul (2026)"
+    },
+    {
+      "label": "Experiencia en TI",
+      "value": "2 prácticas, 2024-2025"
+    }
+  ],
+  "recruiter.highlightsLabel": "Destacados",
+  "recruiter.highlights": [
+    "Unos 400 tickets de soporte resueltos en ServiceNow",
+    "Más de 1.000 documentos migrados de Confluence a SharePoint",
+    "Más de 50 cuentas de usuario creadas en Active Directory y Google Admin",
+    "Prototipo full-stack de control horario con las APIs de OpenAI y Meta",
+    "3er puesto en el Startup Weekend Cyber Security 2025"
+  ],
+  "recruiter.skillsLabel": "Habilidades principales",
+  "recruiter.languagesLabel": "Idiomas",
+  "recruiter.languages": [
+    {
+      "name": "Portugués",
+      "level": "Nativo",
+      "score": 5
+    },
+    {
+      "name": "Inglés",
+      "level": "Fluido",
+      "score": 4
+    },
+    {
+      "name": "Español",
+      "level": "Bueno",
+      "score": 3
+    },
+    {
+      "name": "Alemán",
+      "level": "Básico",
+      "score": 2
+    }
+  ],
+  "recruiter.cvLabel": "Descarga mi CV",
+  "recruiter.cvEn": "CV en inglés",
+  "recruiter.cvDe": "CV en alemán",
+  "recruiter.cvNote": "PDF. Teléfono y referencias a petición.",
+  "recruiter.contact": "Contáctame",
+  "hero.cv": "Descargar CV",
+  "hero.recruiters": "Resumen en 1 minuto",
+  "palette.cv": "Descargar CV"
 };
 
 export default es;
