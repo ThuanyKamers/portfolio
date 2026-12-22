@@ -1,5 +1,6 @@
 import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react-swc'
+import { languagePages } from './scripts/language-pages'
 
 // Content Security Policy aplicada só na build (o modo dev usa scripts inline do Vite)
 const CSP = [
@@ -26,7 +27,7 @@ const cspPlugin = (): Plugin => ({
 // https://vite.dev/config/
 // A build e o preview usam o caminho do GitHub Pages, o modo dev fica na raiz
 export default defineConfig(({ command, isPreview }) => ({
-  plugins: [react(), cspPlugin()],
+  plugins: [react(), cspPlugin(), languagePages()],
   base: command === 'build' || isPreview ? '/portfolio/' : '/',
   build: {
     rollupOptions: {
