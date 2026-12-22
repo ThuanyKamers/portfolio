@@ -20,7 +20,8 @@
     "prebuild": "node scripts/fetch-tryhackme.mjs && node scripts/fetch-writeups.mjs",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cv": "node scripts/cv/build-cv.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
