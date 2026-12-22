@@ -9,6 +9,7 @@ import WorkExperience from './sections/WorkExperience';
 import Projects from './sections/Projects';
 import TechStack from './sections/TechStack';
 import Achievements from './sections/Achievements';
+import Recruiters from './sections/Recruiters';
 import Footer from './components/Footer';
 import SnowBackground from './components/SnowBackground';
 import ChatWidget from './components/chat/ChatWidget';
@@ -86,6 +87,7 @@ function App() {
         <div id="smooth-content">
           <main id="content" tabIndex={-1} className="w-full flex flex-col items-center relative overflow-x-hidden" style={{ zIndex: 1 }}>
             <Hero />
+            <Recruiters />
             <div className="h-20 md:h-32" />
             <WorkExperience />
             <div className="h-20 md:h-32" />
