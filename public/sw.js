@@ -38,13 +38,15 @@ self.addEventListener('fetch', (event) => {
 
   event.respondWith(
     caches.match(request).then((hit) => {
+      // Arquivos com hash no nome não precisam ser conferidos de novo
+      if (hit && url.pathname.includes('/assets/')) return hit;
       const fresh = fetch(request).then((response) => {
         put(request, response.clone());
         return response;
       });
       if (!hit) return fresh;
-      // Arquivos com hash no nome não precisam ser conferidos de novo
-      if (!url.pathname.includes('/assets/')) fresh.catch(() => {});
+      // Atualiza por trás; se estiver sem internet, fica só a cópia do cache
+      fresh.catch(() => {});
       return hit;
     })
   );
