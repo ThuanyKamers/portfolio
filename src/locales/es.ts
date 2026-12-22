@@ -67,6 +67,8 @@ const es = {
   "hero.role": "Desarrolladora Junior y Soporte de TI",
   "hero.roles": ["Desarrolladora Junior", "Soporte de TI", "Estudiante de Ciberseguridad"],
   "hero.description": "Licenciatura en Sistemas de Información",
+  "seo.title": "Thuany Kamers | Desarrolladora Junior y Soporte de TI",
+  "seo.description": "Portafolio de Thuany Kamers, desarrolladora de software enfocada en web, móvil y ciberseguridad.",
   "tech.title": "Mis",
   "tech.subtitle": "Tecnologías",
   "contact.title": "Habla",
