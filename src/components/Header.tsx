@@ -1,6 +1,6 @@
 import React, { useCallback, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { FaBriefcase, FaCode, FaEnvelope, FaRocket, FaShieldAlt, FaTrophy } from 'react-icons/fa';
+import { FaBriefcase, FaCode, FaEnvelope, FaRocket, FaShieldAlt, FaTrophy, FaUserTie } from 'react-icons/fa';
 import { FiSearch } from 'react-icons/fi';
 import { LanguageSwitcher } from './ui/LanguageSwitcher';
 import { SoundToggle } from './ui/SoundToggle';
@@ -8,8 +8,9 @@ import DockNav from './DockNav';
 import { scrollToSection as jumpTo } from '../utils/scrollToSection';
 import { LINKS } from './SocialLinks';
 
-const NAV_IDS = ['experience', 'tech-stack', 'projects', 'writeups', 'achievements', 'contact'] as const;
+const NAV_IDS = ['recruiters', 'experience', 'tech-stack', 'projects', 'writeups', 'achievements', 'contact'] as const;
 const NAV_KEYS: Record<typeof NAV_IDS[number], string> = {
+  'recruiters': 'nav.recruiters',
   'experience': 'nav.experience',
   'tech-stack': 'nav.techStack',
   'projects': 'nav.projects',
@@ -21,6 +22,7 @@ const NAV_KEYS: Record<typeof NAV_IDS[number], string> = {
 // Ícone de cada seção no Dock; todos em vidro escuro com leve tom índigo
 const DOCK_GRADIENT = 'linear-gradient(160deg, rgba(34, 211, 238, 0.28) 0%, rgba(8, 145, 178, 0.12) 55%, rgba(8, 15, 28, 0.55) 100%)';
 const NAV_ICONS = {
+  'recruiters': FaUserTie,
   'experience': FaBriefcase,
   'tech-stack': FaCode,
   'projects': FaRocket,
