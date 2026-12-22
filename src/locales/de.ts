@@ -239,7 +239,70 @@ const de = {
   "intl.germany.jobs": [
     { "period": "2026", "role": "Sortation Associate", "company": "Amazon — Euskirchen", "description": "Kommissionieren von Paketsäcken und Beladen von Rollwagen (12 Säcke pro Wagen) für die Zustellung. Scannergestütztes Bereitstellen der Rollwagen an den zugewiesenen Übergabepunkten für die Zusteller. Steuerung des Materialkreislaufs: Einsammeln leerer Rollwagen und Vorbereiten leerer Säcke für die Befüllung durch die Nachtschicht." },
     { "period": "2025-26", "role": "Sortation Associate", "company": "Amazon — Aachen", "description": "Abwicklung logistischer Prozesse in einem Verteilzentrum mit hohem Volumen, mit Schwerpunkt auf Problem Solve und Qualitätskontrolle. Durchführung von Induct- und Stow-Prozessen und Sicherstellung der Bestandsgenauigkeit. Scannergestütztes Kommissionieren von Paketsäcken und Bereitstellen von Rollwagen für die Zusteller. Einhaltung von Produktivitäts- und Arbeitssicherheitszielen. Tägliche Zusammenarbeit in einem mehrsprachigen Team (Arbeitssprache: Englisch)." }
-  ]
+  ],
+  "nav.recruiters": "Recruiter",
+  "recruiter.title": "Für",
+  "recruiter.subtitle": "Recruiter",
+  "recruiter.kicker": "tl;dr · 1 Minute Lesezeit",
+  "recruiter.pitch": "Junior-Entwicklerin und IT-Supporterin mit einem Bachelor in Informationssystemen (Abschlussnote 9,1 von 10). Zwei IT-Praktika in Brasilien: Full-Stack-Entwicklung eines webbasierten Zeiterfassungssystems und IT-Support mit rund 400 gelösten Tickets. Heute lebe ich in Deutschland und lerne Cybersecurity mit Schwerpunkt SOC und Blue Team.",
+  "recruiter.facts": [
+    {
+      "label": "Ich suche",
+      "value": "Stellen als Junior-Entwicklerin, im IT-Support oder SOC"
+    },
+    {
+      "label": "Wohnort",
+      "value": "Deutschland"
+    },
+    {
+      "label": "Ausbildung",
+      "value": "Bachelor in Informationssystemen, Unisul (2026)"
+    },
+    {
+      "label": "IT-Erfahrung",
+      "value": "2 Praktika, 2024-2025"
+    }
+  ],
+  "recruiter.highlightsLabel": "Highlights",
+  "recruiter.highlights": [
+    "Rund 400 Support-Tickets in ServiceNow gelöst",
+    "Über 1.000 Dokumente von Confluence nach SharePoint migriert",
+    "Über 50 Benutzerkonten in Active Directory und Google Admin eingerichtet",
+    "Full-Stack-Prototyp zur Zeiterfassung mit den APIs von OpenAI und Meta",
+    "3. Platz beim Startup Weekend Cyber Security 2025"
+  ],
+  "recruiter.skillsLabel": "Kernkompetenzen",
+  "recruiter.languagesLabel": "Sprachen",
+  "recruiter.languages": [
+    {
+      "name": "Portugiesisch",
+      "level": "Muttersprache",
+      "score": 5
+    },
+    {
+      "name": "Englisch",
+      "level": "Fließend",
+      "score": 4
+    },
+    {
+      "name": "Spanisch",
+      "level": "Gut",
+      "score": 3
+    },
+    {
+      "name": "Deutsch",
+      "level": "Grundkenntnisse",
+      "score": 2
+    }
+  ],
+  "recruiter.cvLabel": "Lebenslauf herunterladen",
+  "recruiter.cvEn": "Lebenslauf auf Englisch",
+  "recruiter.cvDe": "Lebenslauf auf Deutsch",
+  "recruiter.cvNote": "PDF. Telefonnummer und Referenzen auf Anfrage.",
+  "recruiter.contact": "Kontakt aufnehmen",
+  "hero.cv": "Lebenslauf herunterladen",
+  "hero.recruiters": "Zusammenfassung in 1 Minute",
+  "palette.cv": "Lebenslauf herunterladen"
 };
 
 export default de;
