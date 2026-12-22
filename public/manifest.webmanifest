@@ -1,10 +1,13 @@
 {
+  "id": "./",
   "name": "Thuany Kamers",
   "short_name": "Thuany",
   "description": "Portfolio of Thuany Kamers, software developer with a focus on web, mobile and cybersecurity.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
+  "lang": "en",
+  "dir": "ltr",
   "background_color": "#05080f",
   "theme_color": "#05080f",
   "icons": [
