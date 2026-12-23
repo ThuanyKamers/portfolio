@@ -27,7 +27,7 @@ Meu site de portfólio pessoal, feito com React e TypeScript.
 
 ## Funcionalidades
 
-- Cinco idiomas (inglês, português, espanhol, alemão e francês) com i18next. O inglês vem junto com a página e os outros carregam sob demanda
+- Cinco idiomas (inglês, português, espanhol, alemão e francês) com i18next. O inglês vem junto com a página e os outros carregam sob demanda. Cada idioma tem seu próprio endereço (`/pt/`, `/es/`, `/de/`, `/fr/`), com os textos e os links hreflang já no HTML
 - Visual de console de segurança: fundo escuro com grade, detalhes em ciano e as fontes Inter, Space Grotesk e JetBrains Mono hospedadas no próprio site
 - Globo 3D feito com Three.js que mostra minha experiência por país, carregado só quando a seção se aproxima
 - Seção de writeups com minhas anotações mais recentes do TryHackMe, cada uma legível como página dentro do site (puxadas do repositório TryHackMe-Studies na hora do build)
