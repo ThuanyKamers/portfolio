@@ -60,6 +60,7 @@ npm run dev
 | `npm run build` | Verifica os tipos e gera o site em `dist/` |
 | `npm run preview` | Serve o build em http://localhost:4173/portfolio/ |
 | `npm run lint` | Roda o ESLint |
+| `npm run cv` | Gera de novo os PDFs do currículo em inglês e alemão em `public/cv/` a partir dos textos do site (precisa do Playwright com o Chromium) |
 
 Antes de cada build, a pasta `scripts/` puxa os writeups mais recentes do TryHackMe. Os números do perfil do TryHackMe só são atualizados no GitHub Actions; um build local usa a cópia salva em `src/data/`, para não deixar arquivos alterados no seu computador.
 
@@ -81,6 +82,7 @@ No site publicado, os três valores do EmailJS ficam guardados como secrets do r
 ```
 public/            imagens, ícones, web manifest, service worker e página 404
 scripts/           rodam antes do build: buscam os números do perfil do TryHackMe e os writeups mais recentes
+  cv/              gera os PDFs do currículo (npm run cv)
 src/
   assets/fonts/    Inter, Space Grotesk e JetBrains Mono hospedadas no próprio site
   components/      cabeçalho, rodapé, globo, card de projeto, menu de comandos, terminal escondido e componentes de UI

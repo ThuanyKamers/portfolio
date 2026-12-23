@@ -60,6 +60,7 @@ npm run dev
 | `npm run build` | Type-checks and builds the site into `dist/` |
 | `npm run preview` | Serves the build at http://localhost:4173/portfolio/ |
 | `npm run lint` | Runs ESLint |
+| `npm run cv` | Rebuilds the English and German CV PDFs in `public/cv/` from the site texts (needs Playwright with Chromium) |
 
 Before each build, `scripts/` pulls the latest TryHackMe writeups. The TryHackMe profile numbers are only refreshed in GitHub Actions; a local build uses the saved copy in `src/data/`, so your working tree stays clean.
 
@@ -81,6 +82,7 @@ For the deployed site, the three EmailJS values are stored as repository secrets
 ```
 public/            images, icons, web manifest, service worker and 404 page
 scripts/           run before the build: fetch the TryHackMe profile numbers and the latest writeups
+  cv/              builds the CV PDFs (npm run cv)
 src/
   assets/fonts/    self-hosted Inter, Space Grotesk and JetBrains Mono
   components/      header, footer, globe, project card, command menu, hidden terminal and UI components
