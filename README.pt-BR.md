@@ -31,6 +31,7 @@ Meu site de portfólio pessoal, feito com React e TypeScript.
 - Visual de console de segurança: fundo escuro com grade, detalhes em ciano e as fontes Inter, Space Grotesk e JetBrains Mono hospedadas no próprio site
 - Globo 3D feito com Three.js que mostra minha experiência por país, carregado só quando a seção se aproxima
 - Seção de writeups com minhas anotações mais recentes do TryHackMe, cada uma legível como página dentro do site (puxadas do repositório TryHackMe-Studies na hora do build)
+- Resumo de um minuto para recrutadores, com os PDFs do currículo em inglês e alemão para baixar
 - Filtro de projetos (desenvolvimento, segurança, comunidade)
 - Menu de comandos com Ctrl/⌘ + K para ir a uma seção, abrir o chat, trocar o idioma ou silenciar os sons
 - Sons de interface feitos com a Web Audio API, com botão de mudo no cabeçalho
@@ -87,7 +88,7 @@ src/
   assets/fonts/    Inter, Space Grotesk e JetBrains Mono hospedadas no próprio site
   components/      cabeçalho, rodapé, globo, card de projeto, menu de comandos, terminal escondido e componentes de UI
     chat/          chat com visitantes (painel, formulário de perfil, seletor de GIFs)
-  sections/        seções da página (Hero, Experiência, Tecnologias, Projetos, Writeups, Conquistas, Contato)
+  sections/        seções da página (Hero, Recrutadores, Experiência, Tecnologias, Projetos, Writeups, Conquistas, Contato)
   locales/         traduções, um arquivo por idioma
   data/            lista de writeups e números salvos do perfil do TryHackMe
   styles/          estilos globais e design tokens, um arquivo por seção

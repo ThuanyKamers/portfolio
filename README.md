@@ -31,6 +31,7 @@ My personal portfolio website, built with React and TypeScript.
 - Security-console look: dark grid background, cyan accents and self-hosted Inter, Space Grotesk and JetBrains Mono fonts
 - 3D globe built with Three.js that shows my experience by country, loaded only when its section gets close
 - Writeups section with my latest TryHackMe notes, each one readable as a page inside the site (pulled from the TryHackMe-Studies repo at build time)
+- One-minute summary for recruiters, with English and German CV PDFs to download
 - Project filter (development, security, community)
 - Command menu with Ctrl/⌘ + K to jump to a section, open the chat, switch language or mute sounds
 - Interface sounds made with the Web Audio API, with a mute button in the header
@@ -87,7 +88,7 @@ src/
   assets/fonts/    self-hosted Inter, Space Grotesk and JetBrains Mono
   components/      header, footer, globe, project card, command menu, hidden terminal and UI components
     chat/          visitor chat (panel, profile form, GIF picker)
-  sections/        page sections (Hero, Work Experience, Tech Stack, Projects, Writeups, Achievements, Contact)
+  sections/        page sections (Hero, Recruiters, Work Experience, Tech Stack, Projects, Writeups, Achievements, Contact)
   locales/         translations, one file per language
   data/            list of writeups and saved TryHackMe profile numbers
   styles/          global styles and design tokens, one file per section
