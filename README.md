@@ -27,7 +27,7 @@ My personal portfolio website, built with React and TypeScript.
 
 ## Features
 
-- Five languages (English, Portuguese, Spanish, German and French) with i18next. English ships with the page and the others load on demand
+- Five languages (English, Portuguese, Spanish, German and French) with i18next. English ships with the page and the others load on demand. Each language has its own address (`/pt/`, `/es/`, `/de/`, `/fr/`) with its texts and hreflang links already in the HTML
 - Security-console look: dark grid background, cyan accents and self-hosted Inter, Space Grotesk and JetBrains Mono fonts
 - 3D globe built with Three.js that shows my experience by country, loaded only when its section gets close
 - Writeups section with my latest TryHackMe notes, each one readable as a page inside the site (pulled from the TryHackMe-Studies repo at build time)
