@@ -346,7 +346,7 @@ const ChatPanel: React.FC<{ style?: React.CSSProperties; origin?: { x: number; y
         <div className="imsg-header">
           {/* A seta volta para a escolha de nome e bandeira; quem fecha o chat é o X do botão flutuante */}
           <button type="button" className="imsg-back" aria-label={t('chat.editProfile')} onClick={() => setEditing(true)}>
-            <FaChevronLeft size={20} />
+            <FaChevronLeft size={20} aria-hidden />
           </button>
         </div>
       )}
@@ -415,7 +415,7 @@ const ChatPanel: React.FC<{ style?: React.CSSProperties; origin?: { x: number; y
           {!profile ? (
             <div className="imsg-compose">
               <button type="button" className="imsg-join" onClick={() => setEditing(true)}>
-                <FaUserPlus size={15} /> {t('chat.joinCta')}
+                <FaUserPlus size={15} aria-hidden /> {t('chat.joinCta')}
               </button>
             </div>
           ) : (
@@ -431,7 +431,7 @@ const ChatPanel: React.FC<{ style?: React.CSSProperties; origin?: { x: number; y
                   aria-label={t('chat.gif')}
                   aria-pressed={gifOpen}
                 >
-                  <FaPlus size={14} />
+                  <FaPlus size={14} aria-hidden />
                 </button>
               )}
               <div className="imsg-field">
@@ -445,7 +445,7 @@ const ChatPanel: React.FC<{ style?: React.CSSProperties; origin?: { x: number; y
                 />
                 {text.trim() && (
                   <button type="submit" className="imsg-send" aria-label={t('chat.send')} disabled={sending}>
-                    <FaArrowUp size={13} />
+                    <FaArrowUp size={13} aria-hidden />
                   </button>
                 )}
               </div>
