@@ -160,7 +160,7 @@ const Achievements: React.FC = () => {
               className="inline-flex items-center gap-2 rounded-full text-sm font-semibold transition-colors hover:bg-white/10"
               style={{ border: "1px solid rgba(255,255,255,0.2)", color: "var(--foreground)", padding: "12px 24px" }}
             >
-              <FaLinkedin /> {t("achievements.certs.linkedin")} →
+              <FaLinkedin aria-hidden /> {t("achievements.certs.linkedin")} <span aria-hidden>→</span>
             </a>
           </div>
         </div>

@@ -248,7 +248,7 @@ const WorkExperience: React.FC = () => {
         ))}
         {e.doc && (
           <a className="work__doc" href={e.doc.url} target="_blank" rel="noopener noreferrer">
-            {e.doc.label} <FaExternalLinkAlt size={11} />
+            {e.doc.label} <FaExternalLinkAlt size={11} aria-hidden />
           </a>
         )}
       </div>
