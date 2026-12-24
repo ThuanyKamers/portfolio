@@ -141,7 +141,7 @@ const ChatWidget: React.FC = () => {
           setOpen((o) => !o);
         }}
       >
-        {open ? <FaTimes size={26} /> : <FaCommentDots size={38} />}
+        {open ? <FaTimes size={26} aria-hidden /> : <FaCommentDots size={38} aria-hidden />}
       </motion.button>
     </>
   );
