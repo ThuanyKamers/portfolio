@@ -175,7 +175,7 @@ const CommandPalette: React.FC = () => {
                 onMouseMove={() => setActive(i)}
                 onClick={() => execute(c)}
               >
-                <span className="palette__icon">{c.icon}</span>
+                <span className="palette__icon" aria-hidden>{c.icon}</span>
                 <span className="palette__label">{c.label}</span>
                 {i === current && <FiCornerDownLeft className="palette__enter" aria-hidden />}
               </li>
