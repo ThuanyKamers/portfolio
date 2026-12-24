@@ -69,7 +69,7 @@ const LanguageDropdown = () => {
         >
           <MdTranslate aria-hidden style={{ fontSize: '22px' }} />
           <motion.span aria-hidden variants={iconVariants} style={{ fontSize: '16px', display: 'flex' }}>
-            <FiChevronDown />
+            <FiChevronDown aria-hidden />
           </motion.span>
         </motion.button>
 

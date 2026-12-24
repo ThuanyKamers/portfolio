@@ -24,7 +24,7 @@ export const SoundToggle: React.FC = () => {
         if (muted) play('tap');
       }}
     >
-      {muted ? <FiVolumeX size={18} /> : <FiVolume2 size={18} />}
+      {muted ? <FiVolumeX size={18} aria-hidden /> : <FiVolume2 size={18} aria-hidden />}
     </button>
   );
 };

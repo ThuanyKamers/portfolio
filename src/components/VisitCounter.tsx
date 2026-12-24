@@ -35,7 +35,7 @@ const VisitCounter: React.FC = () => {
       className="text-sm inline-flex items-center gap-2"
       style={{ color: 'var(--text-muted)', marginBottom: '12px' }}
     >
-      <FaEye size={13} /> {count} {t('footer.visits')}
+      <FaEye size={13} aria-hidden /> {count} {t('footer.visits')}
     </p>
   );
 };

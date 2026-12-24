@@ -75,7 +75,7 @@ const Header: React.FC = () => {
 
           <div className="site-header__hit" style={{ display: 'flex', justifyContent: 'flex-end', alignItems: 'center', marginRight: '60px' }}>
             <button type="button" className="sound-toggle" onClick={openPalette} aria-label={t('palette.title')} title={`${t('palette.title')} (Ctrl+K)`}>
-              <FiSearch size={18} />
+              <FiSearch size={18} aria-hidden />
             </button>
             <SoundToggle />
             <LanguageSwitcher />
@@ -87,7 +87,7 @@ const Header: React.FC = () => {
 
           <div className="flex items-center gap-4">
             <button type="button" className="sound-toggle" onClick={openPalette} aria-label={t('palette.title')} title={t('palette.title')}>
-              <FiSearch size={18} />
+              <FiSearch size={18} aria-hidden />
             </button>
             <SoundToggle />
             <LanguageSwitcher />
