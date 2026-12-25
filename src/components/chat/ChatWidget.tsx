@@ -49,6 +49,9 @@ const ChatWidget: React.FC = () => {
   const clamp = useCallback(() => {
     const el = button.current;
     if (!el) return;
+    // Sem arrastar, o CSS já prende o balão no canto. No iPhone a barra do Safari some e volta
+    // ao rolar (disparando "resize"), e corrigir a posição no meio dessa animação fazia o balão pular.
+    if (x.get() === 0 && y.get() === 0) return measure();
     const r = el.getBoundingClientRect();
     if (r.right > window.innerWidth) x.set(x.get() - (r.right - window.innerWidth) - GAP);
     if (r.left < 0) x.set(x.get() - r.left + GAP);
