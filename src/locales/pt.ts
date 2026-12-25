@@ -243,6 +243,7 @@ const pt = {
     { "period": "2025-26", "role": "Sortation Associate", "company": "Amazon — Aachen", "description": "Execução de processos logísticos em um centro de distribuição de alto volume, com foco em Problem Solve e controle de qualidade. Realização dos processos de Induct e Stow, garantindo a precisão do inventário. Separação de sacos de pacotes e posicionamento de carrinhos com auxílio de scanner para os motoristas de entrega. Cumprimento das metas de produtividade e de segurança do trabalho. Colaboração diária em uma equipe multilíngue (idioma de trabalho: inglês)." }
   ],
   "nav.recruiters": "Recrutadores",
+  "recruiter.back": "Voltar ao portfólio",
   "recruiter.title": "Para",
   "recruiter.subtitle": "Recrutadores",
   "recruiter.kicker": "tl;dr · leitura de 1 minuto",

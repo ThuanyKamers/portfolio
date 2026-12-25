@@ -9,7 +9,6 @@ import WorkExperience from './sections/WorkExperience';
 import Projects from './sections/Projects';
 import TechStack from './sections/TechStack';
 import Achievements from './sections/Achievements';
-import Recruiters from './sections/Recruiters';
 import Footer from './components/Footer';
 import SnowBackground from './components/SnowBackground';
 import ChatWidget from './components/chat/ChatWidget';
@@ -17,6 +16,7 @@ import Writeups from './sections/Writeups';
 import CommandPalette from './components/CommandPalette';
 import SecretTerminal from './components/SecretTerminal';
 import WriteupReader from './components/WriteupReader';
+import RecruiterPage from './components/RecruiterPage';
 import { useTranslation } from 'react-i18next';
 import { scrollToSection } from './utils/scrollToSection';
 
@@ -83,11 +83,11 @@ function App() {
       <CommandPalette />
       <SecretTerminal />
       <WriteupReader />
+      <RecruiterPage />
       <div id="smooth-wrapper">
         <div id="smooth-content">
           <main id="content" tabIndex={-1} className="w-full flex flex-col items-center relative overflow-x-hidden" style={{ zIndex: 1 }}>
             <Hero />
-            <Recruiters />
             <div className="h-20 md:h-32" />
             <WorkExperience />
             <div className="h-20 md:h-32" />
