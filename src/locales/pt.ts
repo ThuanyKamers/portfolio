@@ -290,11 +290,6 @@ const pt = {
       "name": "Espanhol",
       "level": "Bom",
       "score": 3
-    },
-    {
-      "name": "Alemão",
-      "level": "Básico",
-      "score": 2
     }
   ],
   "recruiter.cvLabel": "Baixe meu currículo",

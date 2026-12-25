@@ -290,11 +290,6 @@ const de = {
       "name": "Spanisch",
       "level": "Gut",
       "score": 3
-    },
-    {
-      "name": "Deutsch",
-      "level": "Grundkenntnisse",
-      "score": 2
     }
   ],
   "recruiter.cvLabel": "Lebenslauf herunterladen",
