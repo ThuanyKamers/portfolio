@@ -4,6 +4,7 @@ import { FiArrowRight, FiArrowUpRight } from 'react-icons/fi';
 import { play } from '../utils/sound';
 import { WRITEUPS, WRITEUPS_REPO, writeupHref } from '../data/writeups';
 import thm from '../data/tryhackme.json';
+import NewTabHint from '../components/ui/NewTabHint';
 
 const SHOWN = 6;
 
@@ -31,6 +32,7 @@ const Writeups: React.FC = () => {
           <span className="thm__stat">{t('writeups.thm.level')}<strong>{thm.level}</strong></span>
         </span>
         <FiArrowUpRight className="thm__arrow" aria-hidden />
+        <NewTabHint />
       </a>
 
       <ul className="writeups">
@@ -49,7 +51,7 @@ const Writeups: React.FC = () => {
       </ul>
 
       <a className="writeups__all" href={WRITEUPS_REPO} target="_blank" rel="noopener noreferrer" data-reveal>
-        {t('writeups.all', { count: WRITEUPS.length })} <FiArrowUpRight aria-hidden />
+        {t('writeups.all', { count: WRITEUPS.length })} <FiArrowUpRight aria-hidden /><NewTabHint />
       </a>
     </section>
   );

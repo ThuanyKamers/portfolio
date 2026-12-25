@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { FiArrowLeft, FiArrowUpRight } from 'react-icons/fi';
 import { WRITEUPS, WRITEUPS_REPO, slugOf } from '../data/writeups';
 import { play } from '../utils/sound';
+import NewTabHint from './ui/NewTabHint';
 
 // Página de leitura de um writeup, aberta por cima do site pelo endereço #writeup/<slug>.
 // O conteúdo vem de public/writeups/<slug>.json, gerado na build por scripts/fetch-writeups.mjs,
@@ -127,7 +128,7 @@ const WriteupReader: React.FC = () => {
             {meta?.topics.map((topic) => <span key={topic} className="reader__chip">{topic}</span>)}
             {page && <span className="reader__chip reader__chip--muted">{t('writeups.read.minutes', { n: page.minutes })}</span>}
             <a className="reader__chip reader__chip--muted" href={github} target="_blank" rel="noopener noreferrer">
-              {t('writeups.read.github')} <FiArrowUpRight aria-hidden />
+              {t('writeups.read.github')} <FiArrowUpRight aria-hidden /><NewTabHint />
             </a>
           </div>
 
@@ -135,7 +136,7 @@ const WriteupReader: React.FC = () => {
           {failed && (
             <p className="reader__status">
               {t('writeups.read.error')}{' '}
-              <a href={github} target="_blank" rel="noopener noreferrer">{t('writeups.read.github')}</a>
+              <a href={github} target="_blank" rel="noopener noreferrer">{t('writeups.read.github')}<NewTabHint /></a>
             </p>
           )}
           {/* HTML gerado na build a partir dos writeups do próprio repositório; HTML solto no markdown vira texto */}

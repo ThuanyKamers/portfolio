@@ -6,6 +6,7 @@ const fr = {
   "tech.groups.security": "Sécurité (en apprentissage)",
   "hero.status": "Ouverte à de nouvelles opportunités",
   "a11y.skip": "Aller au contenu",
+  "a11y.newTab": "s'ouvre dans un nouvel onglet",
   "nav.writeups": "Writeups",
   "writeups.title": "Derniers",
   "writeups.subtitle": "Writeups",
