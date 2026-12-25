@@ -290,11 +290,6 @@ const en = {
       "name": "Spanish",
       "level": "Good",
       "score": 3
-    },
-    {
-      "name": "German",
-      "level": "Basic",
-      "score": 2
     }
   ],
   "recruiter.cvLabel": "Download my CV",
