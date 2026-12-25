@@ -6,6 +6,7 @@ import { LINKS } from './SocialLinks';
 import { isMuted, play, setMuted } from '../utils/sound';
 import { scrollToSection } from '../utils/scrollToSection';
 import { CV } from '../utils/cv';
+import { openRecruiters } from '../utils/recruiters';
 
 interface Command {
   id: string;
@@ -16,7 +17,6 @@ interface Command {
 }
 
 const SECTIONS = [
-  ['recruiters', 'nav.recruiters'],
   ['experience', 'nav.experience'],
   ['tech-stack', 'nav.techStack'],
   ['projects', 'nav.projects'],
@@ -77,6 +77,7 @@ const CommandPalette: React.FC = () => {
   const commands = useMemo<Command[]>(() => [
     { id: 'top', group: t('palette.go'), label: t('palette.top'), icon: <FiArrowUp />, run: () => window.scrollTo({ top: 0, behavior: 'smooth' }) },
     ...SECTIONS.map(([id, key]) => ({ id, group: t('palette.go'), label: t(key), icon: <FiHash />, run: () => scrollToSection(id) })),
+    { id: 'recruiters', group: t('palette.go'), label: t('nav.recruiters'), icon: <FiHash />, run: openRecruiters },
     { id: 'cv-en', group: t('palette.actions'), label: `${t('palette.cv')} (EN)`, icon: <FiDownload />, run: () => void window.open(CV.en, '_blank', 'noopener') },
     { id: 'cv-de', group: t('palette.actions'), label: `${t('palette.cv')} (DE)`, icon: <FiDownload />, run: () => void window.open(CV.de, '_blank', 'noopener') },
     { id: 'chat', group: t('palette.actions'), label: t('chat.open'), icon: <FiMessageCircle />, run: () => window.dispatchEvent(new Event('chat:open')) },
