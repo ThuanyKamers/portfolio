@@ -7,10 +7,10 @@ import { SoundToggle } from './ui/SoundToggle';
 import DockNav from './DockNav';
 import { scrollToSection as jumpTo } from '../utils/scrollToSection';
 import { LINKS } from './SocialLinks';
+import { openRecruiters } from '../utils/recruiters';
 
-const NAV_IDS = ['recruiters', 'experience', 'tech-stack', 'projects', 'writeups', 'achievements', 'contact'] as const;
+const NAV_IDS = ['experience', 'tech-stack', 'projects', 'writeups', 'achievements', 'contact'] as const;
 const NAV_KEYS: Record<typeof NAV_IDS[number], string> = {
-  'recruiters': 'nav.recruiters',
   'experience': 'nav.experience',
   'tech-stack': 'nav.techStack',
   'projects': 'nav.projects',
@@ -22,7 +22,6 @@ const NAV_KEYS: Record<typeof NAV_IDS[number], string> = {
 // Ícone de cada seção no Dock; todos em vidro escuro com leve tom índigo
 const DOCK_GRADIENT = 'linear-gradient(160deg, rgba(34, 211, 238, 0.28) 0%, rgba(8, 145, 178, 0.12) 55%, rgba(8, 15, 28, 0.55) 100%)';
 const NAV_ICONS = {
-  'recruiters': FaUserTie,
   'experience': FaBriefcase,
   'tech-stack': FaCode,
   'projects': FaRocket,
@@ -74,6 +73,9 @@ const Header: React.FC = () => {
           <div />
 
           <div className="site-header__hit" style={{ display: 'flex', justifyContent: 'flex-end', alignItems: 'center', marginRight: '60px' }}>
+            <button type="button" className="sound-toggle" onClick={openRecruiters} aria-label={t('nav.recruiters')} title={t('nav.recruiters')}>
+              <FaUserTie size={17} aria-hidden />
+            </button>
             <button type="button" className="sound-toggle" onClick={openPalette} aria-label={t('palette.title')} title={`${t('palette.title')} (Ctrl+K)`}>
               <FiSearch size={18} aria-hidden />
             </button>
@@ -86,6 +88,9 @@ const Header: React.FC = () => {
         <div className="flex md:hidden items-center justify-end h-16">
 
           <div className="flex items-center gap-4">
+            <button type="button" className="sound-toggle" onClick={openRecruiters} aria-label={t('nav.recruiters')} title={t('nav.recruiters')}>
+              <FaUserTie size={17} aria-hidden />
+            </button>
             <button type="button" className="sound-toggle" onClick={openPalette} aria-label={t('palette.title')} title={t('palette.title')}>
               <FiSearch size={18} aria-hidden />
             </button>
