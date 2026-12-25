@@ -302,8 +302,6 @@ const fr = {
   "recruiter.cvDe": "CV en allemand",
   "recruiter.cvNote": "PDF. Téléphone et références sur demande.",
   "recruiter.contact": "Me contacter",
-  "hero.cv": "Télécharger le CV",
-  "hero.recruiters": "Résumé en 1 minute",
   "palette.cv": "Télécharger le CV"
 };
 
