@@ -302,8 +302,6 @@ const pt = {
   "recruiter.cvDe": "Currículo em alemão",
   "recruiter.cvNote": "PDF. Telefone e referências sob pedido.",
   "recruiter.contact": "Fale comigo",
-  "hero.cv": "Baixar currículo",
-  "hero.recruiters": "Resumo em 1 minuto",
   "palette.cv": "Baixar currículo"
 };
 

@@ -1,9 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { FiArrowDown, FiDownload } from 'react-icons/fi';
 import { asset } from '../utils/asset';
-import { cvFor } from '../utils/cv';
-import { scrollToSection } from '../utils/scrollToSection';
 
 const canAnimate = () =>
   typeof window !== 'undefined' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -91,15 +88,6 @@ const Hero: React.FC = () => {
 
           <p className="hero__desc">{t('hero.description')}</p>
 
-          {/* Atalhos para quem está recrutando: o PDF no idioma do site e o resumo logo abaixo */}
-          <div className="hero__actions">
-            <a className="btn-primary" href={cvFor(i18n.language)} download type="application/pdf">
-              <FiDownload aria-hidden /> {t('hero.cv')}
-            </a>
-            <button type="button" className="hero__link" onClick={() => scrollToSection('recruiters')}>
-              {t('hero.recruiters')} <FiArrowDown aria-hidden />
-            </button>
-          </div>
         </div>
 
         {/* Avatar em pixel art dentro de uma mira, inclinando com o mouse */}

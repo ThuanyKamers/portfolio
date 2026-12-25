@@ -302,8 +302,6 @@ const de = {
   "recruiter.cvDe": "Lebenslauf auf Deutsch",
   "recruiter.cvNote": "PDF. Telefonnummer und Referenzen auf Anfrage.",
   "recruiter.contact": "Kontakt aufnehmen",
-  "hero.cv": "Lebenslauf herunterladen",
-  "hero.recruiters": "Zusammenfassung in 1 Minute",
   "palette.cv": "Lebenslauf herunterladen"
 };
 
