@@ -4,6 +4,7 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { FiArrowUpRight, FiChevronLeft, FiChevronRight } from 'react-icons/fi';
 import { PhotoMosaic, type MosaicPhoto } from './PhotoMosaic';
+import NewTabHint from './ui/NewTabHint';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -151,7 +152,7 @@ export const ShowcaseItem: React.FC<ShowcaseItemProps> = ({
                 href={primary.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`${title}, ${primary.label}`}
+                aria-label={`${title}, ${primary.label} (${t('a11y.newTab')})`}
                 onClick={(e) => e.stopPropagation()}
               >
                 {primary.label} <FiArrowUpRight aria-hidden />
@@ -207,7 +208,7 @@ export const ShowcaseItem: React.FC<ShowcaseItemProps> = ({
                 rel="noopener noreferrer"
                 className="showcase__link"
               >
-                {l.label} <FiArrowUpRight aria-hidden />
+                {l.label} <FiArrowUpRight aria-hidden /><NewTabHint />
               </a>
             ))}
           </div>

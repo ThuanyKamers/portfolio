@@ -4,6 +4,7 @@ import { asset } from "../utils/asset";
 import { ShowcaseItem, type ShowcaseItemProps } from "../components/Showcase";
 import type { MosaicPhoto } from "../components/PhotoMosaic";
 import { FaLinkedin } from "react-icons/fa";
+import NewTabHint from "../components/ui/NewTabHint";
 
 // Tamanho real de cada foto: o mosaico reserva o espaço antes de carregar
 const SW_PHOTOS: MosaicPhoto[] = [
@@ -101,6 +102,7 @@ const CertCard: React.FC<{ cert: Certificate }> = ({ cert }) => {
         <p className="text-xs" style={{ color: "#a5f3fc" }}>{cert.issuer}</p>
         <p className="text-xs text-white/50">{cert.date}</p>
       </div>
+      {cert.url && <NewTabHint />}
     </Tag>
   );
 };
@@ -160,7 +162,7 @@ const Achievements: React.FC = () => {
               className="inline-flex items-center gap-2 rounded-full text-sm font-semibold transition-colors hover:bg-white/10"
               style={{ border: "1px solid rgba(255,255,255,0.2)", color: "var(--foreground)", padding: "12px 24px" }}
             >
-              <FaLinkedin aria-hidden /> {t("achievements.certs.linkedin")} <span aria-hidden>→</span>
+              <FaLinkedin aria-hidden /> {t("achievements.certs.linkedin")} <span aria-hidden>→</span><NewTabHint />
             </a>
           </div>
         </div>

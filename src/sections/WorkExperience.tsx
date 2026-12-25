@@ -6,6 +6,7 @@ import { FaExternalLinkAlt } from "react-icons/fa";
 import { asset } from "../utils/asset";
 import { play } from "../utils/sound";
 import { lastClick, zoomIn, zoomOut, type ZoomSource } from "../utils/macZoom";
+import NewTabHint from "../components/ui/NewTabHint";
 
 // O globo (three.js) é a parte mais pesada do site: só é baixado quando o visitante abre o painel
 const Globe = lazy(() => import("../components/Globe"));
@@ -248,7 +249,7 @@ const WorkExperience: React.FC = () => {
         ))}
         {e.doc && (
           <a className="work__doc" href={e.doc.url} target="_blank" rel="noopener noreferrer">
-            {e.doc.label} <FaExternalLinkAlt size={11} aria-hidden />
+            {e.doc.label} <FaExternalLinkAlt size={11} aria-hidden /><NewTabHint />
           </a>
         )}
       </div>

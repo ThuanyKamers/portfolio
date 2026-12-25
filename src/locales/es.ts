@@ -6,6 +6,7 @@ const es = {
   "tech.groups.security": "Seguridad (en estudio)",
   "hero.status": "Abierta a nuevas oportunidades",
   "a11y.skip": "Saltar al contenido",
+  "a11y.newTab": "se abre en una pestaña nueva",
   "nav.writeups": "Writeups",
   "writeups.title": "Últimos",
   "writeups.subtitle": "Writeups",

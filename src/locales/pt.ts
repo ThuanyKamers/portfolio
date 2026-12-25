@@ -6,6 +6,7 @@ const pt = {
   "tech.groups.security": "Segurança (em estudo)",
   "hero.status": "Aberta a novas oportunidades",
   "a11y.skip": "Pular para o conteúdo",
+  "a11y.newTab": "abre em uma nova aba",
   "nav.writeups": "Writeups",
   "writeups.title": "Últimos",
   "writeups.subtitle": "Writeups",
