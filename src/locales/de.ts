@@ -7,6 +7,7 @@ const de = {
   "hero.status": "Offen für neue Möglichkeiten",
   "a11y.skip": "Zum Inhalt springen",
   "a11y.newTab": "öffnet in einem neuen Tab",
+  "a11y.mainNav": "Hauptnavigation",
   "nav.writeups": "Writeups",
   "writeups.title": "Neueste",
   "writeups.subtitle": "Writeups",

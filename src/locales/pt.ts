@@ -7,6 +7,7 @@ const pt = {
   "hero.status": "Aberta a novas oportunidades",
   "a11y.skip": "Pular para o conteúdo",
   "a11y.newTab": "abre em uma nova aba",
+  "a11y.mainNav": "Navegação principal",
   "nav.writeups": "Writeups",
   "writeups.title": "Últimos",
   "writeups.subtitle": "Writeups",
