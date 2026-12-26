@@ -7,6 +7,7 @@ import { isMuted, play, setMuted } from '../utils/sound';
 import { scrollToSection } from '../utils/scrollToSection';
 import { CV } from '../utils/cv';
 import { openRecruiters } from '../utils/recruiters';
+import NewTabHint from './ui/NewTabHint';
 
 interface Command {
   id: string;
@@ -14,6 +15,8 @@ interface Command {
   label: string;
   icon: React.ReactNode;
   run: () => void;
+  // Abre em outra aba (window.open): o leitor de tela recebe o aviso
+  external?: boolean;
 }
 
 const SECTIONS = [
@@ -78,8 +81,8 @@ const CommandPalette: React.FC = () => {
     { id: 'top', group: t('palette.go'), label: t('palette.top'), icon: <FiArrowUp />, run: () => window.scrollTo({ top: 0, behavior: 'smooth' }) },
     ...SECTIONS.map(([id, key]) => ({ id, group: t('palette.go'), label: t(key), icon: <FiHash />, run: () => scrollToSection(id) })),
     { id: 'recruiters', group: t('palette.go'), label: t('nav.recruiters'), icon: <FiHash />, run: openRecruiters },
-    { id: 'cv-en', group: t('palette.actions'), label: `${t('palette.cv')} (EN)`, icon: <FiDownload />, run: () => void window.open(CV.en, '_blank', 'noopener') },
-    { id: 'cv-de', group: t('palette.actions'), label: `${t('palette.cv')} (DE)`, icon: <FiDownload />, run: () => void window.open(CV.de, '_blank', 'noopener') },
+    { id: 'cv-en', group: t('palette.actions'), label: `${t('palette.cv')} (EN)`, icon: <FiDownload />, external: true, run: () => void window.open(CV.en, '_blank', 'noopener') },
+    { id: 'cv-de', group: t('palette.actions'), label: `${t('palette.cv')} (DE)`, icon: <FiDownload />, external: true, run: () => void window.open(CV.de, '_blank', 'noopener') },
     { id: 'chat', group: t('palette.actions'), label: t('chat.open'), icon: <FiMessageCircle />, run: () => window.dispatchEvent(new Event('chat:open')) },
     {
       id: 'sound', group: t('palette.actions'), label: t('palette.sound'), icon: <FiVolume2 />,
@@ -92,7 +95,7 @@ const CommandPalette: React.FC = () => {
       id: `lang-${code}`, group: t('palette.language'), label: name, icon: <FiGlobe />, run: () => void i18n.changeLanguage(code),
     })),
     ...LINKS.map(({ label, href }) => ({
-      id: `link-${label}`, group: t('palette.links'), label, icon: <FiExternalLink />,
+      id: `link-${label}`, group: t('palette.links'), label, icon: <FiExternalLink />, external: true,
       run: () => void window.open(href, '_blank', 'noopener,noreferrer'),
     })),
   ], [t, i18n]);
@@ -177,7 +180,7 @@ const CommandPalette: React.FC = () => {
                 onClick={() => execute(c)}
               >
                 <span className="palette__icon" aria-hidden>{c.icon}</span>
-                <span className="palette__label">{c.label}</span>
+                <span className="palette__label">{c.label}{c.external && <NewTabHint />}</span>
                 {i === current && <FiCornerDownLeft className="palette__enter" aria-hidden />}
               </li>
             </React.Fragment>
