@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence, type MotionValue } from 'framer-motion';
 import type { IconType } from 'react-icons';
+import { useTranslation } from 'react-i18next';
 
 export interface DockItem {
   id: string;
@@ -22,6 +23,7 @@ const MAX = 68;
 const RANGE = 150;
 
 const DockIcon: React.FC<{ item: DockItem; mouse: MotionValue<number>; onSelect: (id: string) => void }> = ({ item, mouse, onSelect }) => {
+  const { t } = useTranslation();
   const ref = useRef<HTMLButtonElement>(null);
   const [hovered, setHovered] = useState(false);
 
@@ -40,7 +42,8 @@ const DockIcon: React.FC<{ item: DockItem; mouse: MotionValue<number>; onSelect:
     <motion.button
       ref={ref}
       type="button"
-      aria-label={item.label}
+      // Links externos abrem em outra aba: o leitor de tela avisa antes
+      aria-label={item.href ? `${item.label} (${t('a11y.newTab')})` : item.label}
       onClick={() => (item.href ? window.open(item.href, '_blank', 'noopener,noreferrer') : onSelect(item.id))}
       onHoverStart={() => setHovered(true)}
       onHoverEnd={() => setHovered(false)}
