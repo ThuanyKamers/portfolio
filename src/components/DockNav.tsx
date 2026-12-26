@@ -73,11 +73,13 @@ const DockIcon: React.FC<{ item: DockItem; mouse: MotionValue<number>; onSelect:
 };
 
 const DockNav: React.FC<DockNavProps> = ({ items, links = [], onSelect }) => {
+  const { t } = useTranslation();
   const mouseY = useMotionValue(Infinity);
 
   return (
     <nav
       className="dock"
+      aria-label={t('a11y.mainNav')}
       onMouseMove={(e) => mouseY.set(e.clientY)}
       onMouseLeave={() => mouseY.set(Infinity)}
     >

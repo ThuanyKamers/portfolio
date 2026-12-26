@@ -142,7 +142,7 @@ const Header: React.FC = () => {
           backgroundColor: 'var(--background)',
         }}
       >
-        <nav className="flex flex-col" style={{ padding: '4px 20px 20px', gap: '4px' }}>
+        <nav className="flex flex-col" aria-label={t('a11y.mainNav')} style={{ padding: '4px 20px 20px', gap: '4px' }}>
           {navItems.map((item) => (
             <button
               type="button"
