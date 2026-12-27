@@ -1,9 +1,4 @@
 /* Chat ao vivo: balão flutuante de vidro (mesmo visual do dock) e painel */
-.chat-bounds {
-  position: fixed;
-  inset: 8px 8px calc(8px + env(safe-area-inset-bottom));
-  pointer-events: none;
-}
 .chat-fab {
   position: fixed;
   right: 22px;
