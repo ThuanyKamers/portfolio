@@ -34,7 +34,10 @@ const ChatWidget: React.FC = () => {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
   const [anchor, setAnchor] = useState<DOMRect | null>(null);
-  const constraints = useRef<HTMLDivElement>(null);
+  // Limites do arraste, medidos a cada toque. Não uso um elemento da tela como limite (ref)
+  // porque o framer-motion reposiciona o balão sempre que esse elemento muda de tamanho, e no
+  // iPhone a barra do navegador muda o tamanho dele ao rolar: o balão pulava para o meio da tela.
+  const [bounds, setBounds] = useState({ top: 0, left: 0, right: 0, bottom: 0 });
   const button = useRef<HTMLButtonElement>(null);
   const dragged = useRef(false);
   const x = useMotionValue(0);
@@ -43,6 +46,21 @@ const ChatWidget: React.FC = () => {
   const measure = useCallback(() => {
     if (button.current) setAnchor(button.current.getBoundingClientRect());
   }, []);
+
+  const measureBounds = useCallback(() => {
+    const el = button.current;
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    // Posição do balão sem o arraste, que é a origem dos limites
+    const left = r.left - x.get();
+    const top = r.top - y.get();
+    setBounds({
+      left: GAP - left,
+      right: window.innerWidth - GAP - (left + r.width),
+      top: GAP - top,
+      bottom: window.innerHeight - GAP - (top + r.height),
+    });
+  }, [x, y]);
 
   // Mantém o balão dentro da tela ao redimensionar a janela.
   // A posição arrastada vale só até recarregar: o balão sempre nasce no canto inferior direito.
@@ -105,7 +123,6 @@ const ChatWidget: React.FC = () => {
 
   return (
     <>
-      <div ref={constraints} className="chat-bounds" aria-hidden="true" />
       <AnimatePresence>
         {open && anchor && (
           <Suspense fallback={null}>
@@ -121,7 +138,8 @@ const ChatWidget: React.FC = () => {
         aria-expanded={open}
         title={t('chat.open')}
         drag
-        dragConstraints={constraints}
+        dragConstraints={bounds}
+        onPointerDown={measureBounds}
         dragMomentum={false}
         dragElastic={0}
         style={{ x, y }}
