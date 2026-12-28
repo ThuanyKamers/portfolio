@@ -167,11 +167,12 @@ const WorkExperience: React.FC = () => {
   const source = useRef<ZoomSource>(null);
   const closing = useRef(false);
 
-  const openViewer = (entry: Entry, index: number) => {
+  // useCallback marks this as an event handler, so the ref is only touched on click
+  const openViewer = useCallback((entry: Entry, index: number) => {
     source.current = lastClick();
     play("pop");
     setViewer({ entry, index });
-  };
+  }, []);
 
   const isOpen = viewer !== null;
   useLayoutEffect(() => {
