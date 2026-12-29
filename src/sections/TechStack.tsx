@@ -3,7 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { FiShield } from 'react-icons/fi';
 import type { IconType } from 'react-icons';
 import { FaMicrosoft, FaTicketAlt, FaUsersCog } from 'react-icons/fa';
-import { SiConfluence, SiGoogle, SiOracle } from 'react-icons/si';
+import { GrOracle } from 'react-icons/gr';
+import { SiConfluence, SiGoogle } from 'react-icons/si';
 import { asset } from '../utils/asset';
 
 const TECHS = [
@@ -38,7 +39,7 @@ const TOOLS: { name: string; color: string; Icon: IconType }[] = [
   { name: "Confluence", color: "#2684FF", Icon: SiConfluence },
   { name: "Google Admin", color: "#4285F4", Icon: SiGoogle },
   { name: "Active Directory", color: "#0078D6", Icon: FaUsersCog },
-  { name: "JD Edwards", color: "#F80000", Icon: SiOracle },
+  { name: "JD Edwards", color: "#F80000", Icon: GrOracle },
 ];
 
 type Tech = { name: string; color: string; iconUrl?: string; Icon?: IconType };
