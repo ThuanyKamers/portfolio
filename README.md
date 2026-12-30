@@ -106,4 +106,4 @@ Found a problem? Please report it privately, as described in [SECURITY.md](SECUR
 
 ## License
 
-[MIT](LICENSE)
+This project is licensed under the [MIT License](LICENSE).
