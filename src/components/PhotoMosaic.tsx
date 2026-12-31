@@ -94,6 +94,7 @@ export const PhotoMosaic: React.FC<PhotoMosaicProps> = ({ photos, title }) => {
 
   const boxRef = useRef<HTMLDivElement>(null);
   const imgRef = useRef<HTMLImageElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
   const closing = useRef(false);
   const tileRect = useCallback(
     (i: number) => rootRef.current?.querySelector<HTMLElement>(`[data-index="${i}"]`)?.getBoundingClientRect() ?? null,
@@ -106,6 +107,8 @@ export const PhotoMosaic: React.FC<PhotoMosaicProps> = ({ photos, title }) => {
     if (!isOpen || open === null) return;
     const img = imgRef.current;
     const from = tileRect(open);
+    // Leva o foco do teclado para dentro do visualizador, para o Tab e o leitor de tela começarem ali
+    closeRef.current?.focus({ preventScroll: true });
     if (!img) return;
     if (img.complete && img.naturalWidth) zoomIn(img, from);
     else img.addEventListener('load', () => zoomIn(img, from), { once: true });
@@ -116,9 +119,12 @@ export const PhotoMosaic: React.FC<PhotoMosaicProps> = ({ photos, title }) => {
   const close = useCallback(() => {
     if (closing.current || open === null) return;
     closing.current = true;
-    zoomOut(imgRef.current, tileRect(open), boxRef.current).then(() => {
+    const index = open;
+    zoomOut(imgRef.current, tileRect(index), boxRef.current).then(() => {
       closing.current = false;
       setOpen(null);
+      // Devolve o foco à miniatura da foto que estava aberta, em vez de perdê-lo no topo da página
+      rootRef.current?.querySelector<HTMLElement>(`[data-index="${index}"]`)?.focus({ preventScroll: true });
     });
   }, [open, tileRect]);
   const step = useCallback(
@@ -181,7 +187,7 @@ export const PhotoMosaic: React.FC<PhotoMosaicProps> = ({ photos, title }) => {
             className="lightbox__img"
             onClick={(e) => e.stopPropagation()}
           />
-          <button type="button" className="lightbox__btn lightbox__close" onClick={close} aria-label={t("work.close")}><FiX aria-hidden /></button>
+          <button ref={closeRef} type="button" className="lightbox__btn lightbox__close" onClick={close} aria-label={t("work.close")}><FiX aria-hidden /></button>
           <button type="button" className="lightbox__btn lightbox__prev" onClick={(e) => { e.stopPropagation(); step(-1); }} aria-label={t("work.prev")}><FiChevronLeft aria-hidden /></button>
           <button type="button" className="lightbox__btn lightbox__next" onClick={(e) => { e.stopPropagation(); step(1); }} aria-label={t("work.next")}><FiChevronRight aria-hidden /></button>
           <span className="lightbox__counter">{open + 1} / {photos.length}</span>
