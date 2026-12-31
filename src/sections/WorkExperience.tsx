@@ -166,17 +166,23 @@ const WorkExperience: React.FC = () => {
   const cardRef = useRef<HTMLDivElement>(null);
   const source = useRef<ZoomSource>(null);
   const closing = useRef(false);
+  const opener = useRef<HTMLElement | null>(null);
+  const closeBtn = useRef<HTMLButtonElement>(null);
 
   // useCallback marks this as an event handler, so the ref is only touched on click
   const openViewer = useCallback((entry: Entry, index: number) => {
     source.current = lastClick();
+    opener.current = document.activeElement as HTMLElement | null;
     play("pop");
     setViewer({ entry, index });
   }, []);
 
   const isOpen = viewer !== null;
   useLayoutEffect(() => {
-    if (isOpen) zoomIn(cardRef.current, source.current);
+    if (!isOpen) return;
+    zoomIn(cardRef.current, source.current);
+    // Leva o foco do teclado para dentro do visualizador, para o Tab e o leitor de tela começarem ali
+    closeBtn.current?.focus({ preventScroll: true });
   }, [isOpen]);
 
   const closeViewer = useCallback(() => {
@@ -186,6 +192,8 @@ const WorkExperience: React.FC = () => {
     zoomOut(cardRef.current, source.current, backdropRef.current).then(() => {
       closing.current = false;
       setViewer(null);
+      // Devolve o foco à foto que abriu o visualizador
+      opener.current?.focus({ preventScroll: true });
     });
   }, []);
 
@@ -362,7 +370,7 @@ const WorkExperience: React.FC = () => {
       {viewer && current && createPortal(
         <div ref={backdropRef} className="work-viewer" onClick={closeViewer} role="dialog" aria-modal="true" aria-label={viewer.entry.company}>
           <div ref={cardRef} className="work-viewer__card" onClick={(ev) => ev.stopPropagation()}>
-            <button type="button" className="work-viewer__close" onClick={closeViewer} aria-label={t("work.close")}>
+            <button ref={closeBtn} type="button" className="work-viewer__close" onClick={closeViewer} aria-label={t("work.close")}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden>
                 <path d="M18 6 6 18M6 6l12 12" />
               </svg>
