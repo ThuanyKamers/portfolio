@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 import { FiChevronLeft, FiChevronRight, FiX } from 'react-icons/fi';
 import { zoomIn, zoomOut } from '../utils/macZoom';
+import { trapTab } from '../utils/focusTrap';
 
 export interface MosaicPhoto {
   src: string;
@@ -139,6 +140,7 @@ export const PhotoMosaic: React.FC<PhotoMosaicProps> = ({ photos, title }) => {
       if (e.key === 'Escape') close();
       else if (e.key === 'ArrowRight') step(1);
       else if (e.key === 'ArrowLeft') step(-1);
+      else trapTab(e, boxRef.current);
     };
     window.addEventListener('keydown', onKey);
     return () => {
