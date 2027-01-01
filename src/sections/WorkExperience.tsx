@@ -7,6 +7,7 @@ import { asset } from "../utils/asset";
 import { play } from "../utils/sound";
 import { lastClick, zoomIn, zoomOut, type ZoomSource } from "../utils/macZoom";
 import NewTabHint from "../components/ui/NewTabHint";
+import { trapTab } from "../utils/focusTrap";
 
 // O globo (three.js) é a parte mais pesada do site: só é baixado quando o visitante abre o painel
 const Globe = lazy(() => import("../components/Globe"));
@@ -212,6 +213,7 @@ const WorkExperience: React.FC = () => {
       if (e.key === "Escape") closeViewer();
       else if (e.key === "ArrowRight") step(1);
       else if (e.key === "ArrowLeft") step(-1);
+      else trapTab(e, backdropRef.current);
     };
     window.addEventListener("keydown", onKey);
     return () => {
