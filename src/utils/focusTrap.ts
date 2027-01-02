@@ -8,10 +8,12 @@ export const trapTab = (e: KeyboardEvent, container: HTMLElement | null) => {
   const first = items[0];
   const last = items[items.length - 1];
   const active = document.activeElement;
-  if (e.shiftKey && (active === first || !container.contains(active))) {
+  // O próprio diálogo com foco (tabIndex -1) conta como fora, para o Shift+Tab não escapar dele
+  const outside = active === container || !container.contains(active);
+  if (e.shiftKey && (active === first || outside)) {
     e.preventDefault();
     last.focus();
-  } else if (!e.shiftKey && (active === last || !container.contains(active))) {
+  } else if (!e.shiftKey && (active === last || outside)) {
     e.preventDefault();
     first.focus();
   }
