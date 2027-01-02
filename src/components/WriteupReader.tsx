@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { FiArrowLeft, FiArrowUpRight } from 'react-icons/fi';
 import { WRITEUPS, WRITEUPS_REPO, slugOf } from '../data/writeups';
 import { play } from '../utils/sound';
+import { trapTab } from '../utils/focusTrap';
 import NewTabHint from './ui/NewTabHint';
 
 // Página de leitura de um writeup, aberta por cima do site pelo endereço #writeup/<slug>.
@@ -74,7 +75,10 @@ const WriteupReader: React.FC = () => {
 
   useEffect(() => {
     if (!slug) return;
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') close();
+      else trapTab(e, scroller.current);
+    };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [slug, close]);
