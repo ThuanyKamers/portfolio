@@ -6,6 +6,7 @@ import { CV } from '../utils/cv';
 import { RECRUITERS_HASH } from '../utils/recruiters';
 import { scrollToSection } from '../utils/scrollToSection';
 import { play } from '../utils/sound';
+import { trapTab } from '../utils/focusTrap';
 
 interface Fact { label: string; value: string }
 interface Language { name: string; level: string; score: number }
@@ -48,7 +49,10 @@ const RecruiterPage: React.FC = () => {
 
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') close();
+      else trapTab(e, scroller.current);
+    };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [open, close]);
