@@ -59,6 +59,8 @@ const WriteupReader: React.FC = () => {
     if (!slug) return;
     document.documentElement.style.overflow = 'hidden';
     scroller.current?.scrollTo(0, 0);
+    // Leva o foco do teclado para o writeup, para o Tab não continuar na página do fundo
+    scroller.current?.focus();
     return () => { document.documentElement.style.overflow = ''; };
   }, [slug]);
 
@@ -102,7 +104,7 @@ const WriteupReader: React.FC = () => {
   const github = meta ? `${WRITEUPS_REPO}/blob/main/${meta.file}` : WRITEUPS_REPO;
 
   return createPortal(
-    <div ref={scroller} className="reader" role="dialog" aria-modal="true" aria-label={page?.title ?? meta?.room ?? 'Writeup'}>
+    <div ref={scroller} tabIndex={-1} className="reader" role="dialog" aria-modal="true" aria-label={page?.title ?? meta?.room ?? 'Writeup'}>
       <div className="reader__bar">
         <button type="button" className="reader__back" onClick={close}>
           <FiArrowLeft aria-hidden /> {t('writeups.read.back')}
